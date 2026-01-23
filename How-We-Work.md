@@ -41,7 +41,7 @@ We follow a strict and organized review process to ensure that all deliverables 
 Beyond code:
 
 * All components — including documentation, UI prototypes, and architecture models — must be reviewed by a team member who did not work on that section
-* Dedicated review checklists are used to guide these reviews
+* Dedicated review checklists are used to guide these reviews and can be found through this link: https://github.com/The-Innovators-390/TheInnovators/issues?q=is%3Aissue%20state%3Aopen%20label%3Achecklist
 
 This “fresh-eyes” approach helps catch subtle mistakes and improves overall quality and consistency.
 
