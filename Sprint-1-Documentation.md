@@ -86,6 +86,9 @@ Our twice-weekly meetings were identified as a key success, as they provided a c
 
 We also recognized the value of our peer-review process for non-coding deliverables, where a “fresh-eyes” approach helped detect errors, improve clarity, and raise the overall quality of our work.
 
+<img width="1065" height="253" alt="image" src="https://github.com/user-attachments/assets/4e06e5ad-5a97-410b-a18c-d026778eb647" />
+
+_Example of peer review ensuring UI prototypes fully satisfy user story acceptance criteria._
 
 **Improvements:**
 
@@ -97,7 +100,6 @@ A second challenge was the loss of pull-request review requests in busy message 
 
 Finally, we identified the need to improve decision-making speed, especially during UI prototyping, where waiting for formal meetings slowed progress; this led to the creation of a quick-feedback channel using polls and reactions to enable rapid consensus without disrupting deeper discussions. These improvements significantly strengthened our workflow and prepared the team for a more efficient and focused Sprint 2.
 
-<img width="1157" height="723" alt="Screenshot 2026-01-23 175440" src="https://github.com/user-attachments/assets/113ab411-5b67-447a-881d-2eb9d1290127" />
 
 
 ***
