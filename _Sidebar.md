@@ -8,7 +8,7 @@
 ## Product & Planning
 - [[Backlog Management]]
 - [[Personas & Accessibility]]
-- [[UI-Mockups-‐-Sprint-1]]
+- [[UI Mockups - Sprint 1]]
 - [[Architecture and Design]]
 
 ## Releases
