@@ -107,7 +107,9 @@ _Figure 3:Dedicated PR review channel used to submit pull requests and assign re
 
 Finally, we identified the need to improve decision-making speed, especially during UI prototyping, where waiting for formal meetings slowed progress; this led to the creation of a quick-feedback channel using polls and reactions to enable rapid consensus without disrupting deeper discussions. These improvements significantly strengthened our workflow and prepared the team for a more efficient and focused Sprint 2.
 
+<img width="1243" height="627" alt="image" src="https://github.com/user-attachments/assets/0fb12797-2e66-4945-ad20-72aeb1626337" />
 
+_Figure 4: Quick-feedback channel using reactions and polls to enable rapid team decisions without delaying progress._
 
 ***
 
