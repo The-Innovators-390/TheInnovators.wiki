@@ -88,7 +88,7 @@ We also recognized the value of our peer-review process for non-coding deliverab
 
 <img width="1065" height="253" alt="image" src="https://github.com/user-attachments/assets/4e06e5ad-5a97-410b-a18c-d026778eb647" />
 
-_Example of peer review ensuring UI prototypes fully satisfy user story acceptance criteria._
+_Figure 1: Example of peer review ensuring UI prototypes fully satisfy user story acceptance criteria._
 
 **Improvements:**
 
@@ -97,7 +97,7 @@ One major issue was communication overload, caused by poorly structured discussi
 
 <img width="376" height="627" alt="image" src="https://github.com/user-attachments/assets/13f4c000-246c-430f-88d4-7ee1fba7bcae" />
 
-_Figure 1: Channel structure introduced to organize discussions by topic and improve team coordination._
+_Figure 2: Channel structure introduced to organize discussions by topic and improve team coordination._
 
 A second challenge was the loss of pull-request review requests in busy message threads, which created delays in our timeline. This was addressed by creating a dedicated PR review channel where links and reviewer tags are posted for fast and visible action.
 
