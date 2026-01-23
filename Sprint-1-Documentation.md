@@ -95,6 +95,10 @@ _Example of peer review ensuring UI prototypes fully satisfy user story acceptan
 However, like any newly formed team, we faced challenges in finding the most effective way to collaborate. 
 One major issue was communication overload, caused by poorly structured discussion channels, which led to information being lost and conversations jumping between topics; this was resolved through honest and good-faithed feedback that led to reorganizing our Discord server into clearly defined channels for different sub-sections of our project as shown below for the backlog planning, UI design, and architecture.
 
+<img width="376" height="627" alt="image" src="https://github.com/user-attachments/assets/13f4c000-246c-430f-88d4-7ee1fba7bcae" />
+
+_Figure 1: Channel structure introduced to organize discussions by topic and improve team coordination._
+
 A second challenge was the loss of pull-request review requests in busy message threads, which created delays in our timeline. This was addressed by creating a dedicated PR review channel where links and reviewer tags are posted for fast and visible action.
 
 
