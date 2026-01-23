@@ -77,13 +77,35 @@ _More details are available below in the Retrospective section._
 
 **Sprint 1 Restrospective**
 
+As Sprint 1 came to an end, the team conducted a retrospective to reflect on our collaboration, identify strengths, and address areas for improvement.
+
+**Positive notes:**
+
+We agreed that the team demonstrated a high level of energy, commitment, and pride in delivering high-quality work, which created a strong and positive team dynamic throughout the sprint. 
+Our twice-weekly meetings were identified as a key success, as they provided a consistent space for discussing progress, sharing creative ideas, and resolving issues, while detailed meeting minutes ensured that all members remained aligned even when absent. 
+
+We also recognized the value of our peer-review process for non-coding deliverables, where a “fresh-eyes” approach helped detect errors, improve clarity, and raise the overall quality of our work.
+
+**Improvements:**
+
+However, like any newly formed team, we faced challenges in finding the most effective way to collaborate. 
+One major issue was communication overload, caused by poorly structured discussion channels, which led to information being lost and conversations jumping between topics; this was resolved through honest and good-faithed feedback that led to reorganizing our Discord server into clearly defined channels for different sub-sections of our project as shown below for the backlog planning, UI design, and architecture.
+
+A second challenge was the loss of pull-request review requests in busy message threads, which created delays in our timeline. This was addressed by creating a dedicated PR review channel where links and reviewer tags are posted for fast and visible action.
+
+
+Finally, we identified the need to improve decision-making speed, especially during UI prototyping, where waiting for formal meetings slowed progress; this led to the creation of a quick-feedback channel using polls and reactions to enable rapid consensus without disrupting deeper discussions. These improvements significantly strengthened our workflow and prepared the team for a more efficient and focused Sprint 2.
+
 
 
 ***
 
 **Important Links**
 
-Backlog:
-Personas:
+Backlog Management: Our Backlog can be viewed through the following link
+https://github.com/The-Innovators-390/TheInnovators/wiki/Backlog-Management
+
+Personas & Accessbility: Our Personas and Accessibility assessment can be viewed through this link 
+https://github.com/The-Innovators-390/TheInnovators/wiki/Personas-%26-Accessibility
 
 
