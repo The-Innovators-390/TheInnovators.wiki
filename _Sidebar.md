@@ -2,13 +2,13 @@
 - [[Home]]
 
 ## Process
-- [[Meet the Team - The Innovators]]
+- [[Meet-the-Team-‐-The-Innovators]]
 - [[How We Work]]
 
 ## Product & Planning
 - [[Backlog Management]]
 - [[Personas & Accessibility]]
-- [[UI Mockups - Sprint 1]]
+- [[UI-Mockups-‐-Sprint-1]]
 - [[Architecture and Design]]
 
 ## Releases
