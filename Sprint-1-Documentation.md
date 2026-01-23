@@ -111,9 +111,11 @@ Finally, we identified the need to improve decision-making speed, especially dur
 **Important Links**
 
 Backlog Management: Our Backlog can be viewed through the following link
+
 https://github.com/The-Innovators-390/TheInnovators/wiki/Backlog-Management
 
 Personas & Accessbility: Our Personas and Accessibility assessment can be viewed through this link 
+
 https://github.com/The-Innovators-390/TheInnovators/wiki/Personas-%26-Accessibility
 
 
