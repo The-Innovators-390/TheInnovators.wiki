@@ -101,6 +101,9 @@ _Figure 2: Channel structure introduced to organize discussions by topic and imp
 
 A second challenge was the loss of pull-request review requests in busy message threads, which created delays in our timeline. This was addressed by creating a dedicated PR review channel where links and reviewer tags are posted for fast and visible action.
 
+<img width="1442" height="740" alt="image" src="https://github.com/user-attachments/assets/c173acb4-e0ca-446c-8d24-bb8c0aec4ed4" />
+
+_Figure 3:Dedicated PR review channel used to submit pull requests and assign reviewers, ensuring visibility and timely feedback._
 
 Finally, we identified the need to improve decision-making speed, especially during UI prototyping, where waiting for formal meetings slowed progress; this led to the creation of a quick-feedback channel using polls and reactions to enable rapid consensus without disrupting deeper discussions. These improvements significantly strengthened our workflow and prepared the team for a more efficient and focused Sprint 2.
 
