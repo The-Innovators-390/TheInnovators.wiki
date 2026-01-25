@@ -37,12 +37,15 @@ Users can view their real-time position on campus using a dedicated location but
 
 **Personas:** Uzair, Rehman, Eric, Yaline, Ashley, Ajay, Hamza
 
+<img width="995" height="527" alt="image" src="https://github.com/user-attachments/assets/7580b803-0bf9-46f9-973e-4d4b60ac481c" />
+
 **User Story 1.5 — Building Information**
 
 Selecting a building opens a pop-up containing the building name, code, accessibility features, and overview.
 
 **Personas:** Uzair, Rehman, Eric, Yaline, Ashley, Ajay, Hamza
 
+<img width="1007" height="492" alt="image" src="https://github.com/user-attachments/assets/fe0194cc-9b33-4d62-b2ab-9966eb07dc5d" />
 
 
 
