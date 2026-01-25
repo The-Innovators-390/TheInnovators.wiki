@@ -28,7 +28,7 @@ _Figure 3: Rehman Dakait - First-Year International Graduate Student_
 _Figure 4: Ashley Cornwall - Campus Visitor (Parent of a Concordia Student)_
 
 
-**Accessibility & Inclusion**
+**Accessibility & Equity**
 
 
 ***
