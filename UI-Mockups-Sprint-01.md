@@ -11,6 +11,7 @@ _Note that those are only a few of the mockups prepared for Sprint 2. The full l
 
 This screen allows users to view either campus and automatically centers the map on the selected location (Downtown for SGW, NDG for Loyola) while filtering buildings to only those relevant to the active campus.
 
+
 **Personas:** Uzair, Rehman, Eric, Yaline, Ashley, Ajay, Hamza
 
 <img width="1155" height="497" alt="image" src="https://github.com/user-attachments/assets/ccb8b853-9669-42ec-944b-d538f5673d9b" />
@@ -18,6 +19,7 @@ This screen allows users to view either campus and automatically centers the map
 **User Story 1.2 - Distinguish Campus Buildings**
 
 Custom building overlays replace generic map markers. Concordia buildings are displayed as polygons, color-coded by campus, with centered building codes for clarity and accessibility.
+
 **Personas:** Uzair, Rehman, Eric, Yaline, Ashley, Ajay, Hamza
 
 <img width="1428" height="646" alt="image" src="https://github.com/user-attachments/assets/94b925c2-9527-4ce0-98d4-144ad657b244" />
@@ -32,11 +34,13 @@ The campus toggle allows users to instantly switch between SGW and Loyola. Chang
 **User Story 1.4 — Current Location**
 
 Users can view their real-time position on campus using a dedicated location button. The app adapts to the correct campus and remains usable even when location access is denied.
+
 **Personas:** Uzair, Rehman, Eric, Yaline, Ashley, Ajay, Hamza
 
 **User Story 1.5 — Building Information**
 
 Selecting a building opens a pop-up containing the building name, code, accessibility features, and overview.
+
 **Personas:** Uzair, Rehman, Eric, Yaline, Ashley, Ajay, Hamza
 
 
