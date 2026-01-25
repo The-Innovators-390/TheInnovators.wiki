@@ -19,6 +19,9 @@ The live backlog is maintained directly in GitHub.
 All user stories are GitHub Issues labeled user-story.
 
 View the current backlog here:
+
 https://github.com/The-Innovators-390/TheInnovators/issues?q=is%3Aissue+label%3Auser-story
+
+Labels are used to filter user stories by epic.
 
 This link always reflects the latest prioritized and active set of features for the project.
