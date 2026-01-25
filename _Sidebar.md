@@ -2,7 +2,7 @@
 - [[Home]]
 
 ## Process
-- [[Meet-the-Team-‐-The-Innovators]]
+- [[Meet the Team The Innovators]]
 - [[How We Work]]
 
 ## Product & Planning
