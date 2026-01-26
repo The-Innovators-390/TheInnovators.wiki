@@ -88,6 +88,76 @@ This diagram shows the high-level software components of the system and how they
 
 ## 4.4 Class Diagram:
 
+This class diagram describes the internal structure of the Concordia Campus Guide App and shows how core domain objects, catalogs, and navigation logic interact. The design follows strong object-oriented principles, especially abstraction, low coupling, and high cohesion.
+
+**4.4.1 Structure**
+
+The system is organized into three main layers:
+
+Controller Layer
+- Terminal
+- Navigation
+
+These classes act as entry points for user actions (loading campuses, starting navigation, etc.). They do not directly manipulate domain objects — instead, they delegate requests to catalog services.
+
+**Catalog (Service) Layer**
+
+- CampusCatalog
+- BuildingCatalog
+- RoomCatalog
+- PointOfInterestCatalog
+
+These classes act as information experts. They store, create, and retrieve domain objects and provide search and filtering functionality. This layer isolates the controllers from the internal structure of the data model.
+
+**Domain Layer**
+
+The domain layer represents real-world campus elements:
+- Campus
+- Building
+- Room
+- PointOfInterest
+
+  PointOfInterest is an abstract concept that represents any navigable or relevant location. It is specialized into:
+    - Indoor POIs (Washroom, Elevator, Stairs, WaterFountain)
+    - Outdoor POIs (CoffeeShop, Restaurant)
+
+**4.4.2 Use of Abstraction**
+
+A key design principle in this system is that controllers and services depend on abstractions rather than concrete classes.
+
+**Abstract Base Class**
+PointOfInterest is the abstract superclass for all navigable locations.
+
+This allows:
+- Indoor and outdoor POIs to be treated uniformly
+- Navigation, filtering, and display logic to work with any POI type
+- New POI types (e.g., StudyRoom, Printer, Clinic) to be added without changing existing code
+
+All navigation, filtering, and catalog logic uses PointOfInterest instead of concrete subclasses, reducing coupling.
+
+**4.4.3 Factory and Low Coupling**
+
+The PointOfInterestCatalog acts as a factory, creating POI objects without exposing their concrete types to the rest of the system.
+
+All controllers interact with data through catalogs rather than directly with domain objects. 
+This:
+- Reduces coupling
+- Improves testability
+- Makes the system easier to extend
+
+**4.4.4 Sub-Diagrams by Package**
+
+The class diagram can be logically divided into:
+- Navigation & Control: Terminal, Navigation
+- Catalog Services: CampusCatalog, BuildingCatalog, RoomCatalog, PointOfInterestCatalog
+- Campus Structure: Campus, Building, Room
+- Points of Interest: PointOfInterest, Indoor, Outdoor and their subclasses
+
+<img width="899" height="490" alt="image" src="https://github.com/user-attachments/assets/ce07757d-0ed4-449d-bfc9-dcb71ab1b92e" />
+
+_Figure 4.4 – Class Diagram of the Concordia Campus Guide App_
+
+This diagram shows the internal class structure of the system, including controllers, catalog services, and domain objects such as campuses, buildings, rooms, and points of interest. It highlights the use of abstraction, factories, and catalogs to support indoor and outdoor navigation while keeping the system modular and easy to extend.
 
 ## 4.5 Design Patterns
 
