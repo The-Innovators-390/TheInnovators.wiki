@@ -159,8 +159,58 @@ _Figure 4.4 – Class Diagram of the Concordia Campus Guide App_
 
 This diagram shows the internal class structure of the system, including controllers, catalog services, and domain objects such as campuses, buildings, rooms, and points of interest. It highlights the use of abstraction, factories, and catalogs to support indoor and outdoor navigation while keeping the system modular and easy to extend.
 
-## 4.5 Design Patterns
-
-
 ## 4.6 External Libraries
+
+**1. React & React Native**
+
+Purpose:
+Used for developing the user interface of both the web and mobile versions of the application.
+
+Advantages:
+- Large and active developer community, providing extensive documentation and third-party support.
+- Component-based architecture that promotes modular, reusable, and maintainable UI code.
+- React Native enables code sharing between web and mobile platforms, reducing development time and ensuring consistency across platforms.
+
+Limitations:
+- Requires familiarity with JavaScript and JSX, which may introduce a learning curve for some team members.
+- Performance may be lower than fully native solutions for highly complex animations or graphics-intensive features.
+
+Decision:
+React and React Native were selected for flexibility and ability to support a unified codebase across both web and mobile platforms, making them ideal for a cross-platform campus guide application.
+
+**2. Google Maps API**
+
+Purpose:
+Provides outdoor navigation, mapping, and location-based services within the application.
+
+Advantages:
+- Access to a large and accurate database of Points of Interest (POIs).
+- Real-time traffic information and optimized route calculations.
+- Seamless integration with other Google services, such as Google Calendar and Places.
+
+Limitations:
+- Limited support for detailed indoor navigation.
+- Requires careful management of API usage to control operational costs.
+
+Decision:
+The Google Maps API was chosen for outdoor navigation for reliability, comprehensive feature set, and industry-standard mapping and routing capabilities.
+
+**3. Firebase**
+
+Purpose:
+Used as the backend platform to manage user authentication, real-time data storage, and cloud-based services for the application.
+
+Advantages:
+- Provides built-in authentication services (email, password, and third-party providers), making user management secure and easy to implement.
+- Real-time and cloud-hosted databases (Firestore / Realtime Database) allow data to be synchronized instantly across all users and devices.
+- Scalable cloud infrastructure that grows with the application without requiring server maintenance.
+- Seamless integration with React and React Native environments.
+
+Limitations:
+- Complex data structures and large-scale usage can lead to increased costs if not carefully managed.
+- Limited support for advanced relational data models compared to traditional SQL databases.
+
+Decision:
+Firebase was selected because it provides a fast, secure, and scalable backend solution that simplifies authentication, real-time data handling, and cloud hosting, allowing the team to focus more on application features rather than server infrastructure.
+
 
