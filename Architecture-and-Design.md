@@ -50,7 +50,7 @@ The Terminal class acts as the system controller. It receives user requests (e.g
 
 These classes create objects, store them, and provide search & retrieval functions. They are responsible for managing their respective domain objects, keeping logic well-organized.
 
-<img width="864" height="779" alt="image" src="https://github.com/user-attachments/assets/0d55b1df-b901-45a0-b70a-b532fe5f6e3e" />
+<img width="899" height="779" alt="image" src="https://github.com/user-attachments/assets/012ea5c9-3b00-468a-b28c-b04e2649270d" />
 
 _Figure 4.2 – Domain Model of the Concordia Campus Guide App_
 
