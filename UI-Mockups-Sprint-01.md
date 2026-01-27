@@ -5,6 +5,9 @@ Each screen is linked to a specific user story, supported by personas, and inclu
 These prototypes serve as the reference for implementation during Sprint 2.
 
 _Note that those are only a few of the mockups prepared for Sprint 2. The full list can be viewed through the following link:_
+
+https://docs.google.com/document/d/1UTlfb8wUdsmbIGqfrPqSYxH1eC-Z03SAmmQkx8ZFs3g/edit?tab=t.0
+
 ***
 
 **User Story 1.1 - Support both SGW and Loyola campus maps**
