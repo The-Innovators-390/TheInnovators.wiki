@@ -32,9 +32,6 @@ The team brings together a diverse set of skills across mobile development, back
 **Focus Areas:**   Architecture Model
 
 ### Yash Nathani - 40248536
-**Focus Areas:**   Architecture Model
-
-### Vinuya Sivakolunthu - 40278252
-**Focus Areas:**   
+**Focus Areas:**   Architecture Model  
 
 Team members may contribute to multiple areas depending on sprint priorities. Focus areas reflect current responsibilities and are updated as the project evolves. See Contributions page for detailed breakdown of each member's contributions to this project.
