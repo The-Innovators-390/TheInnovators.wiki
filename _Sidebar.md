@@ -1,5 +1,5 @@
 ## Project Overview
-- [[Home]]
+- [[Introduction]]
 
 ## Process
 - [[Meet the Team: The Innovators]]
