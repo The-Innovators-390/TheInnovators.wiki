@@ -50,7 +50,7 @@ The Terminal class acts as the system controller. It receives user requests (e.g
 
 These classes create objects, store them, and provide search & retrieval functions. They are responsible for managing their respective domain objects, keeping logic well-organized.
 
-<img width="899" height="779" alt="image" src="https://github.com/user-attachments/assets/012ea5c9-3b00-468a-b28c-b04e2649270d" />
+<img width="2230" height="1911" alt="image" src="https://github.com/user-attachments/assets/48f5ea85-13c2-46c3-89df-508931bb8ce0" />
 
 _Figure 4.2 – Domain Model of the Concordia Campus Guide App_
 
@@ -100,19 +100,11 @@ Controller Layer
 
 These classes act as entry points for user actions (loading campuses, starting navigation, etc.). They do not directly manipulate domain objects — instead, they delegate requests to catalog services.
 
-**Catalog (Service) Layer**
-
-- CampusCatalog
-- BuildingCatalog
-- RoomCatalog
-- PointOfInterestCatalog
-
 These classes act as information experts. They store, create, and retrieve domain objects and provide search and filtering functionality. This layer isolates the controllers from the internal structure of the data model.
 
 **Domain Layer**
 
 The domain layer represents real-world campus elements:
-- Campus
 - Building
 - Room
 - PointOfInterest
@@ -149,11 +141,10 @@ This:
 
 The class diagram can be logically divided into:
 - Navigation & Control: Terminal, Navigation
-- Catalog Services: CampusCatalog, BuildingCatalog, RoomCatalog, PointOfInterestCatalog
 - Campus Structure: Campus, Building, Room
 - Points of Interest: PointOfInterest, Indoor, Outdoor and their subclasses
 
-<img width="899" height="490" alt="image" src="https://github.com/user-attachments/assets/ce07757d-0ed4-449d-bfc9-dcb71ab1b92e" />
+<img width="4096" height="2159" alt="image" src="https://github.com/user-attachments/assets/312da1c3-43bb-4c1a-8374-72a010fb46ee" />
 
 _Figure 4.4 – Class Diagram of the Concordia Campus Guide App_
 
