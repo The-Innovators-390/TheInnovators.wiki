@@ -52,6 +52,9 @@ These classes create objects, store them, and provide search & retrieval functio
 
 <img width="2230" height="1911" alt="image" src="https://github.com/user-attachments/assets/48f5ea85-13c2-46c3-89df-508931bb8ce0" />
 
+For better view of the domain model, click of the following link:
+https://drive.google.com/file/d/1kCZoioClLw4XaW3d9Z9xuIDeYDVkVHu-/view?usp=sharing
+
 _Figure 4.2 – Domain Model of the Concordia Campus Guide App_
 
 This diagram represents the core domain entities used for campus navigation, including campuses, buildings, and points of interest (POIs). It also shows how indoor and outdoor POIs are structured and how catalog classes manage these entities using controller, factory, and information expert design patterns.
@@ -145,6 +148,9 @@ The class diagram can be logically divided into:
 - Points of Interest: PointOfInterest, Indoor, Outdoor and their subclasses
 
 <img width="4096" height="2159" alt="image" src="https://github.com/user-attachments/assets/312da1c3-43bb-4c1a-8374-72a010fb46ee" />
+
+For better view, click the following URL:
+https://drive.google.com/file/d/1ykHOXyg2Br5RWRnuoruoklaou_fiTYiG/view?usp=drive_link
 
 _Figure 4.4 – Class Diagram of the Concordia Campus Guide App_
 
