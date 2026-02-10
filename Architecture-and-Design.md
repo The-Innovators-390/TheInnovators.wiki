@@ -80,7 +80,7 @@ The app communicates with multiple external systems to retrieve different data
 * Google Calendar - Class schedule
 
 
-<img width="966" height="779" alt="image" src="https://github.com/user-attachments/assets/6576416f-3002-4d03-abdb-09628ff49922" />
+<img width="870" height="779" alt="image" src="https://github.com/user-attachments/assets/0529cf0e-48d0-44d6-8c69-a1d074160816" />
 
 _Figure 4.3 – Component Model of the Concordia Campus Guide App_
 
