@@ -17,7 +17,7 @@ All planned user stories for Sprint 2 were successfully completed. This achievem
 |  | US-DES: UI Mockups for Sprint 3 |  | ✅ DONE |
 |  | US-ARCH: Update of Architectural Models |  | ✅ DONE |
 
-##Sprint 02 Restrospective
+## Sprint 02 Restrospective
 
 During Sprint 02, the team demonstrated strong collaboration and reliability, which played a key role in the successful delivery of planned tasks. Team members were consistently available to support one another by hopping on calls to resolve technical issues, answering questions promptly, and remaining open to feedback. Tentative deadlines were mostly respected, allowing sub-teams to work efficiently and deliver features according to the sprint plan, while still maintaining enough flexibility to accommodate adjustments. However, the sprint also highlighted areas for improvement. Pull request reviews occasionally took longer than expected, slowing down merges and feature integration. Inconsistent updates in GitHub Projects reduced visibility on task progress, and test merge conflicts caused unnecessary delays. Additionally, last-minute bugs increased pressure close to the deadline, emphasizing the need for earlier stabilization and stricter planning discipline.
 
