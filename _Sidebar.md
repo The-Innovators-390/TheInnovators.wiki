@@ -17,6 +17,8 @@
   - [[Sprint 2 Documentation]]
   - [[UI Mockups Sprint 02]]
   - [[Testing Plan and Report]]
+  - [[Defect Tracking Report]]
+
 
 
 
