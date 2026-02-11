@@ -1,5 +1,7 @@
 The following UI mockups were created in preparation for Sprint 3, during which we will focus on implementing the outdoor directions feature. These mockups help visualize the user flow, define key interactions, and align the team on the design before moving into development.
 
+Full Annotated UI Mockups are available through this link: https://docs.google.com/document/d/1UTlfb8wUdsmbIGqfrPqSYxH1eC-Z03SAmmQkx8ZFs3g/edit?usp=sharing 
+
 **US-7: Choosing a Starting and Destination Point**
 
 This UI mockup illustrates the outdoor directions interface, where users can select their starting point and destination using search fields or by choosing buildings directly from the map. A swap button allows users to quickly reverse the start and destination locations. The interface also includes an account icon for authentication access and maintains a map-centered layout to keep navigation as the primary focus.
