@@ -56,13 +56,16 @@ Recoverability to measure how easily users can recognize an error and return to 
 
 The research made on the tools first started with a research on the metrics we wanted to evaluate. This first research was influenced by a software engineering course (soen 357) which heavily focuses on user experience and user interface design. We looked into the international usability standard ISO 9241-11 which relates to task success rate, time on task and user satisfaction score metrics. We then looked into the Nielsen usability principles which encompass learnability and recoverability. Once we gathered the metrics to test we chose the following tools based on familiarity, accessibility and complexity: 
 
-**Figma prototype testing **
+**Figma prototype testing**
+
 Testing the interactive prototypes based on user stories before the full implementation allows us to verify if the requirements are fully captured by the design prior to code implementation.
 
-**Screen recording **
+**Screen recording**
+
 Recording the mobile screen of the user gives us a real-time evaluation method to check whether or not the app is performing as expected.
 
 **Google forms**
+
 Collecting feedback from users gives us an insight on the user experience and on identifying ways to improve the application.
 
 ## 6.5.3 User Group Characteristics 
