@@ -20,6 +20,8 @@
   - [[Defect Tracking Report]]
   - [[Code Review Report]]
   - [[Refactoring Report]]
+  - [[Quality Measurements]]
+
 
 
 
