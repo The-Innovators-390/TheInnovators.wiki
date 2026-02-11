@@ -111,6 +111,20 @@ Finally, we identified the need to improve decision-making speed, especially dur
 
 _Figure 4: Quick-feedback channel using reactions and polls to enable rapid team decisions without delaying progress._
 
+
+**Keep doing**: Twice a week meeting, 
+
+**Keep doing**: High energy and collaboration 
+
+**Keep Doing**: Detailed meetings minutes + posted as issues on github 
+
+**Start doing**: Use appropriate channel for appropriate topic 
+
+**Stop doing**: Sending everything in general channel 
+**Stop doing**: Waiting too long for feedback to avoid delays and bottlenecks 
+
+**Do more of**: Updating Team on When starting a task to avoid confusion 
+**Do less of**: fly solo
 ***
 
 **Important Links**
