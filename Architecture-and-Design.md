@@ -62,13 +62,20 @@ This diagram represents the core domain entities used for campus navigation, inc
 ## 4.3 Component Diagram:
 The component model shows how the software pieces interact.
 
-**1. Mobile Client**
+**1. Mobile Client (React Native App)**
 
-The React Native App:
-* Displays maps and routes
+The Mobile Client is the main application students use.
+
+It:
+* Displays maps, routes, and POIs
 * Handles user input
 * Shows navigation results and errors
-* Sends requests to backend and external services
+* Coordinates which services to call
+
+Inside the app:
+* App Logic manages workflows
+* API Client communicates with external APIs
+* Device Integration accesses location and sensors
 
 **2. Firebase Platform**
 
@@ -78,16 +85,21 @@ The React Native App:
 **3. External Services**
 
 The app communicates with multiple external systems to retrieve different data
-* Concordia Shuttle API - Shuttle routes
 * Google Maps API - Outdoor routes and POI search
 * Google Calendar - Class schedule
 
+**4. Internal Dataset**
 
-<img width="870" height="779" alt="image" src="https://github.com/user-attachments/assets/0529cf0e-48d0-44d6-8c69-a1d074160816" />
+The system also uses internal campus data:
+* Concordia Shuttle Schedule – Shuttle routes and ETA
+* Indoor Floor Plans – Indoor maps and paths
+
+<img width="870" height="557" alt="SOEN390-ComponentDiagramV4 " src="https://github.com/user-attachments/assets/baab232b-a464-4136-abad-9c8f08663172" />
+
 
 _Figure 4.3 – Component Model of the Concordia Campus Guide App_
 
-This diagram shows the high-level software components of the system and how they interact. The React Native mobile client communicates with Firebase services for authentication and data storage, as well as with external APIs such as Google Maps, Concordia Open Data, Shuttle services, and device location services to provide indoor and outdoor navigation, POI search, and real-time routing.
+This diagram shows the high-level software components of the system and how they interact. It shows how the mobile app connects to Firebase, external APIs, internal datasets, and device services to provide indoor/outdoor navigation, shuttle integration, and class-based routing.
 
 ## 4.4 Class Diagram:
 
