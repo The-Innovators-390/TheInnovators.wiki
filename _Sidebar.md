@@ -28,6 +28,11 @@
   - [[Sprint 4 Documentation]]
   - [[UI Mockups Sprint 04]]
   - [[Design Patterns Update]]
+  - [[Testing Plan and Report]]
+  - [[Defect Tracking Report ~ 2]]
+  - [[Code Review Report ~ 2]]
+  - [[Refactoring Report ~ 2]]
+  - [[Quality Measurements ~2]]
 
 
 
