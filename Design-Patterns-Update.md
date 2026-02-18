@@ -1,0 +1,1 @@
+design pattern update + team decisions + how it was implemented in our code
