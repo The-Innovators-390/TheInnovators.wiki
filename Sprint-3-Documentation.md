@@ -32,6 +32,16 @@ Over the course of two weeks, we completed a total of 187 user story points. The
 
 **Keep Doing**:
 
+1) Our team shifted the way we approach PR reviews during this sprint to make sure we cover all of our bases and merge truly good quality code. This goal of ours was translating in deeper, more detailed pull requests reviews that covered some if not all of the following guiding points:
+
+- Functionality: Does the app continue to behave as before after those new changes? Is the implemented task behaving correctly and as defined by the team?
+
+- Acceptance Tests: Does the implemented task answer **all** of the set acceptance criterias or no?
+
+- User Interface: Does the implemented feature looks like our UI mockups (interface that we agreed upon)? Now that it is implemented, is there any changes that we suggest to make the user experience better? Is the interface considerate of our diverse pool of personas?
+
+- Performance: Is there a way to make our code more performant with a better time complexity? Is there an unecessary block of code that slows down our overall performance?
+
 
 **Stop Doing**:
 
