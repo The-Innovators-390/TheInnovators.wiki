@@ -6,6 +6,9 @@ The following annotated UI prototypes define how the Campus Guide App should beh
 
 _Note: We still have not met with our Product Owner at this moment, mockups will be updated according to feedback after our PO meeting._
 
+For direct access to our mockups and a clearer view, here is our figma project template used for all mockups:
+
+https://www.figma.com/design/R8qJQJ1it8g4d3NID8vi5f/Mockups-390?node-id=0-1&t=K4FAaSMcnLVcyqjD-1
 ***
 
 ### **User Story 14:** Calendar Connection & Error States
