@@ -60,8 +60,14 @@ Over the course of two weeks, we completed a total of 187 user story points. The
 
 The workflow is as follow: When a pull request is pushed and linked to issue A, issue A is automatically moved from the In Progress column to In Review Column. When the PR is approved, issue A is then moved to Closed column. This helps us with maintability and reduces back and forth with other team members as we know now Github projects is 100% up to date.
 
+- To better even more our pull-request reviews, we have decided to implement a new structure regarding reviews where the goal is to focus on at least 3 different components of PR reviewing every time and nominate team members to accomplish them with a delay of 5-8 hours. The goal of this method is to ensure we dive even deeper in the quality of our code and rotate  between team members to make sure everyone is on track and can take over at any moment.
+
 **Do More**:
 
+- Refer to our design patterns when coding a feature. It helps the reviewers better understand your code and avoid repetitive comments such as "This does not follow our design pattern, please adjust" and unnecessary delays. 
+
+- Quick 1- way messages on our communication channel (Discord) updating the team of any advancement. This keeps a sense of harmony as we all know what is actively being worked on and allows for quick and smoother time adjustements if we are anticipating a challenge.
 
 **Do Less**:
+
 
