@@ -25,6 +25,8 @@ Over the course of two weeks, we completed a total of 187 user story points. The
 ## Sprint 03 Burndown Chart
 
 
+<img width="1279" height="683" alt="image" src="https://github.com/user-attachments/assets/9cb088cf-9ef7-49fa-bddb-d8f7dcf14958" />
+
 ## Sprint 03 Restrospective
 
 
