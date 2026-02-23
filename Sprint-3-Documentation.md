@@ -84,7 +84,7 @@ Over the course of two weeks, we completed a total of 187 user story points. The
 
 **Start Doing**:
 
-- To help us with GitHub Projects management, we have decided to implement an automated feature on github that will automatically move issues in github according to the status of the pull request linked to it.
+- To help us with GitHub Projects management, we have decided to implement an automated feature through GitHub Actions that will automatically move issues in github according to the status of the pull request linked to it.
 
 The workflow is as follow: When a pull request is pushed and linked to issue A, issue A is automatically moved from the In Progress column to In Review Column. When the PR is approved, issue A is then moved to Closed column. This helps us with maintability and reduces back and forth with other team members as we know now Github projects is 100% up to date.
 
