@@ -1,7 +1,15 @@
-summary + burndown chart + retrospective
 
 ## Sprint 03 Summary
+During this sprint, the team completed most of the implementation of Epic 2: Outdoor Directions.
 
+This epic focused on implementing all the necessary user flow and user interface that now allows users to select starting and end destinations (including their own real-time location) and get a summary of possibles routes. Users also have the functionality of selecting a preferred transport mode. This choice updates the routes displayed accordingly. After choosing the route and transportation mode, the user have supported live directions to assist him in getting to the chosen end-point. All identified edges cases were handled to ensure smooth user experience.
+
+At the start of the sprint, we had an unexpected delay that affected our initial time estimates. This shift of approximately 56 hours resulted with the decision of postponing the review of US-9 and US-12 (Concordia Shuttle Bus features) to the beginning of the following sprint. Fortunately, thanks to the team's efforts, most of the implementation work for these user stories was completed during Sprint 3, leaving only the pull request review and final UI/functional verification for completion.
+
+Over the course of two weeks, we completed a total of 187 user story points. The workload was manageable and distributed logically among team members according to strengths and responsibilities. End-to-End tests using Maestro were also implemented for 3 out of the 4 completed user stories, which was a better outcome than what we expected due to our unanticipated challenge. The remaining are planned to be implemented early Sprint 4 with a better planning regarding implementation.
+
+
+### Sprint 03 USP Table:
 
 
 | Story ID | Name | Planned USP | Status |
