@@ -31,13 +31,13 @@ Over the course of two weeks, we completed a total of 187 user story points. The
 
 
 **Keep Doing**:
-- 
+
 
 **Stop Doing**:
-- 
+
 
 **Start Doing**:
-- 
+
 
 **Do More**:
 
