@@ -31,12 +31,18 @@ Finally, we create our concrete Strategies (DrivingStrategy, WalkingStrategy, Tr
 
 <img width="1570" height="694" alt="image" src="https://github.com/user-attachments/assets/ccae9fce-8971-46bf-8806-4d6c435ff38e" />
 
+**REF :**
+https://drive.google.com/file/d/13ldVh15klQ0o2qXfzrBj708b_lj1_eOZ/view?usp=drive_link
+
 **Full diagram :**
 https://drive.google.com/file/d/1qVpeSsU01K26NzXFA9kYJj-Aatrgph_c/view?usp=drive_link
 
 ### Class Diagram
 
 <img width="2202" height="765" alt="image" src="https://github.com/user-attachments/assets/52686844-1a4d-4eb3-91e1-d00ba2268a03" />
+
+**REF :**
+https://drive.google.com/file/d/1uJkKJBtS1IEZFL_3Ncf7AGrEp4FolLNf/view?usp=drive_link
 
 **Full diagram :**
 https://drive.google.com/file/d/1dH3j3xZ_7VLOZ9WQkC6A9KAPblXRiGPD/view?usp=drive_link
