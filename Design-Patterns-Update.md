@@ -6,13 +6,13 @@ When fetching the routes for the directions we use 4 modes: driving, walking, tr
 
 The strategy design pattern is a behavioral pattern used when we have a family of algorithm (similar but not exactly the same). In this pattern, 3 components are necessary to implement it:
 
-**1. The Context : **
-> this component is the one that discriminates and dictates/switches between the strategies. This component can be implemented as an interface then implemented as a Concrete Context.
+1. The Context : 
+> This component is the one that discriminates and dictates/switches between the strategies. This component can be implemented as an interface then implemented as a Concrete Context.
 
-**2. The Strategy : **
-> this component is an interface allowing the polymorphism of multiple types of strategies to increase the flexibility, scalability, and reusability of the code. This interface forces the concrete classes that implements it to overload the abstract algorithm that all strategies share but implement at their own desire.
+2. The Strategy : 
+> This component is an interface allowing the polymorphism of multiple types of strategies to increase the flexibility, scalability, and reusability of the code. This interface forces the concrete classes that implements it to overload the abstract algorithm that all strategies share but implement at their own desire.
 
-**3. The concrete strategies : **
+3. The concrete strategies : 
 > these concrete classes implement and execute their own version of the algorithm implemented from the strategy interface when called by the context.
 
 ## Implementation
