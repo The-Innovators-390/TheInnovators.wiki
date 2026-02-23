@@ -34,19 +34,47 @@ Over the course of two weeks, we completed a total of 187 user story points. The
 
 1) Our team shifted the way we approach PR reviews during this sprint to make sure we cover all of our bases and merge truly good quality code. This goal of ours was translating in deeper, more detailed pull requests reviews that covered some if not all of the following guiding points:
 
-- Functionality: Does the app continue to behave as before after those new changes? Is the implemented task behaving correctly and as defined by the team?
+**- Functionality:** Does the app continue to behave as before after those new changes? Is the implemented task behaving correctly and as defined by the team?
 
-- Acceptance Tests: Does the implemented task answer **all** of the set acceptance criterias or no?
+**Example:**  https://github.com/The-Innovators-390/TheInnovators/pull/239
 
-- User Interface: Does the implemented feature looks like our UI mockups (interface that we agreed upon)? Now that it is implemented, is there any changes that we suggest to make the user experience better? Is the interface considerate of our diverse pool of personas?
+<img width="1044" height="365" alt="image" src="https://github.com/user-attachments/assets/2b1587d3-0fae-4892-b0b6-5b314e3cc1ac" />
 
-- Performance: Is there a way to make our code more performant with a better time complexity? Is there an unecessary block of code that slows down our overall performance?
+**- Acceptance Tests:** Does the implemented task answer **all** of the set acceptance criterias or no?
 
-- Code quality: Is the new code of quality? Meaning: can we maintain it? Does it make sense? Is every declared method or variable used? Can we extend it? Is there hidden runtime traps that can be avoided with some refactoring?
+**- User Interface:** Does the implemented feature looks like our UI mockups (interface that we agreed upon)? Now that it is implemented, is there any changes that we suggest to make the user experience better? Is the interface considerate of our diverse pool of personas?
 
-- Refactoring: How can we make this code better? Is the structure and placement following the best option possible? Can we extract a class or method to encourage code reuse and avoid unnecessary duplication?
+**Example:** https://github.com/The-Innovators-390/TheInnovators/pull/252
 
-- Testing: Are the tests for the added tasks covering at least 80% of new code (minimum)? Do they all pass? 
+<img width="1034" height="490" alt="image" src="https://github.com/user-attachments/assets/fbbc9b47-c34a-4d8f-89e2-8a30d4e3b5c0" />
+
+
+**- Performance:** Is there a way to make our code more performant with a better time complexity? Is there an unecessary block of code that slows down our overall performance?
+
+**Example:** https://github.com/The-Innovators-390/TheInnovators/pull/241
+
+<img width="973" height="558" alt="image" src="https://github.com/user-attachments/assets/36044774-856d-4393-b0db-44666e8aef5c" />
+
+
+**- Code quality:** Is the new code of quality? Meaning: can we maintain it? Does it make sense? Is every declared method or variable used? Can we extend it? Is there hidden runtime traps that can be avoided with some refactoring?
+
+**Example:** https://github.com/The-Innovators-390/TheInnovators/pull/251
+
+<img width="960" height="583" alt="image" src="https://github.com/user-attachments/assets/f526ae87-5c8e-4594-a0f6-11b4587862ef" />
+
+
+**- Refactoring:** How can we make this code better? Is the structure and placement following the best option possible? Can we extract a class or method to encourage code reuse and avoid unnecessary duplication?
+
+**Example:** https://github.com/The-Innovators-390/TheInnovators/pull/241
+
+<img width="983" height="395" alt="image" src="https://github.com/user-attachments/assets/6ca5b7c9-81f8-4ed6-9486-0a67d82348fc" />
+
+
+**- Testing:** Are the tests for the added tasks covering at least 80% of new code (minimum)? Do they all pass? 
+
+**Example:** https://github.com/The-Innovators-390/TheInnovators/pull/242
+
+<img width="1030" height="250" alt="image" src="https://github.com/user-attachments/assets/3ee28aa5-818d-4ed2-91b8-06fc4244bdc3" />
 
 
 **Stop Doing**:
@@ -70,4 +98,4 @@ The workflow is as follow: When a pull request is pushed and linked to issue A, 
 
 **Do Less**:
 
-
+- Private Communications and more group updates to make sure we preserve group synergy
