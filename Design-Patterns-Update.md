@@ -21,7 +21,7 @@ In the case of our project, we have the routes that categorized by 4 modes: driv
 
 By creating a RouteStrategy interface, we can abstract the calling of those methods ; instead of having hardcoded difference in the algorithms depending on the code, we can simply abstract the call and encapsulate the logic behind every algorithm through the Strategy which will appropriately implement the correct algorithm through polymorphism.
 
-First, we delegate the context responsability to the main component that renders the routes which is the CampusMap. CampusMap will now have a private attribute RouteStrategy and will instantiate it to each mode throughout the process of display the routes.
+First, we delegate the context responsability to the main component that renders the routes which is the NavigationComponent. The new context will now have a private attribute RouteStrategy and will instantiate it to each mode throughout the process of display the routes.
 
 Second, we create a RouteStrategy interface that will have 2 methods : fetchRoutes, and getBadges.
 
@@ -29,7 +29,17 @@ Finally, we create our concrete Strategies (DrivingStrategy, WalkingStrategy, Tr
 
 ### Domain Model
 
+<img width="1570" height="694" alt="image" src="https://github.com/user-attachments/assets/ccae9fce-8971-46bf-8806-4d6c435ff38e" />
+
+**Full diagram :**
+https://drive.google.com/file/d/1qVpeSsU01K26NzXFA9kYJj-Aatrgph_c/view?usp=drive_link
+
 ### Class Diagram
+
+<img width="2202" height="765" alt="image" src="https://github.com/user-attachments/assets/52686844-1a4d-4eb3-91e1-d00ba2268a03" />
+
+**Full diagram :**
+https://drive.google.com/file/d/1dH3j3xZ_7VLOZ9WQkC6A9KAPblXRiGPD/view?usp=drive_link
 
 ### Additionnal Notes
 
