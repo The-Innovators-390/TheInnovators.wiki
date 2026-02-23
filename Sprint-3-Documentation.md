@@ -42,8 +42,16 @@ Over the course of two weeks, we completed a total of 187 user story points. The
 
 - Performance: Is there a way to make our code more performant with a better time complexity? Is there an unecessary block of code that slows down our overall performance?
 
+- Code quality: Is the new code of quality? Meaning: can we maintain it? Does it make sense? Is every declared method or variable used? Can we extend it? Is there hidden runtime traps that can be avoided with some refactoring?
+
+- Refactoring: How can we make this code better? Is the structure and placement following the best option possible? Can we extract a class or method to encourage code reuse and avoid unnecessary duplication?
+
+- Testing: Are the tests for the added tasks covering at least 80% of new code (minimum)? Do they all pass? 
+
 
 **Stop Doing**:
+
+- Stop waiting that everything is perfect to push the pr for review. One habit change that we would like to work on as a team is taking the habit of pushing pull requests earlier even if some components are missing (like tests). This will give time to other teammates to still review the code and other parts while you work on the remaining details such as adding tests or fixing some minor UI bugs. Additionally, it will help us stay on track with our tentative timeline and remove avoidable pressure from the team.
 
 
 **Start Doing**:
