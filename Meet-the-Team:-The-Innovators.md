@@ -35,6 +35,6 @@ The team brings together a diverse set of skills across mobile development, back
 **Focus Areas:**  DevOps & Infrastructure 
 
 ### Mohammad Alhaji - 40264810
-**Focus Areas:** 
+**Focus Areas:** UX & Interaction Design, DevOps & Infrastructure
 
 Team members may contribute to multiple areas depending on sprint priorities. Focus areas reflect current responsibilities and are updated as the project evolves. See Contributions page for detailed breakdown of each member's contributions to this project.
