@@ -34,7 +34,7 @@ The team brings together a diverse set of skills across mobile development, back
 ### Yash Nathani - 40248536
 **Focus Areas:**  DevOps & Infrastructure 
 
-### Mohammad Alhaji - 
+### Mohammad Alhaji - 40264810
 **Focus Areas:** 
 
 Team members may contribute to multiple areas depending on sprint priorities. Focus areas reflect current responsibilities and are updated as the project evolves. See Contributions page for detailed breakdown of each member's contributions to this project.
