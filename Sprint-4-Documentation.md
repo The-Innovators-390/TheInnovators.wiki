@@ -6,9 +6,7 @@ In addition to development work, story points were also assigned to several non-
 
 https://github.com/orgs/The-Innovators-390/projects/1/views/15 
 
-Furthermore, the team dedicated a significant portion of the sprint to refactoring and code quality improvements. These efforts included restructuring certain files to better align with our chosen design patterns, UI-bugs refactoring, and addressing code quality issues (flagged by SonarQube) through focused pull requests.
-
-According to our planned timeline, the team aimed to complete approximately 80% of the user story implementation during the first week, allowing the second week to focus on refactoring, usability testing and code quality fixes. This plan was successfully followed for the vast majority of the sprint’s tasks.
+Furthermore, the team dedicated a significant portion of the sprint to refactoring and code quality improvements. These efforts included restructuring certain files to better align with our chosen design patterns, UI-bugs refactoring, and addressing code quality issues (flagged by SonarQube) through focused pull requests. According to our planned timeline, the team aimed to complete approximately 80% of the user story implementation during the first week, allowing the second week to focus on refactoring, usability testing and code quality fixes. This plan was successfully followed for the vast majority of the sprint’s tasks.
 
 ### Sprint 04 USP Table:
 
@@ -21,9 +19,24 @@ According to our planned timeline, the team aimed to complete approximately 80% 
 | #95 | US-17: Generate Directions to Next Class (based on the current time) | 32 | ✅ DONE |
 
 
-##Sprint 04 Burndown Chart
+## Sprint 04 Burndown Chart
+
+<img width="947" height="734" alt="image" src="https://github.com/user-attachments/assets/66dfeee3-8f52-4725-9428-1fd3f9517d8a" />
 
 
-##Sprint 04 Retrospective
+## Sprint 04 Retrospective
 
+**Keep Doing:**
+
+
+**Stop Doing:**
+
+
+**Start Doing:**
+
+
+**Do More:**
+
+
+**Do Less:**
 
