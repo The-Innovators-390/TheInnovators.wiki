@@ -27,6 +27,7 @@
   - [[UI Mockups Sprint 03]]
   - [[Sprint 4 Documentation]]
   - [[UI Mockups Sprint 04]]
+  - [[External Librairies for Indoor Navigation]]
   - [[Design Patterns Update]]
   - [[Testing Plan and Report ~ 2]]
   - [[Defect Tracking Report ~ 2]]
