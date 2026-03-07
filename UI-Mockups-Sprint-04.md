@@ -14,4 +14,5 @@ Screen 13:
 
 Personas:
  Uzair Baloch (First-Year Computer Science student), Rehman Dakait (First-Year International student), Eric Miller (Student with visual impairment), Yaline Jamali (Wheelchair user), Ashley Cornwall (Visitor), Ajay Sanyal (Lecturer), Hamza Ali Mazari (Color-blind), all have access to this screen by simply zooming in on the map view of the building
-<img width="1534" height="809" alt="image" src="https://github.com/user-attachments/assets/2e5fff74-115f-489c-8220-63584aa49889" />
+<img width="1326" height="728" alt="image" src="https://github.com/user-attachments/assets/e35d639b-20e6-4037-8521-1475eaca7864" />
+
