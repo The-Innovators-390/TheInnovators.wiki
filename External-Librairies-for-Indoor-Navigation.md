@@ -144,7 +144,7 @@ After evaluating the available options, implementing a fully featured indoor nav
 
 Because of this, we will most likely implement static indoor navigation, where the user manually selects their starting location and destination.
 
-For the actual indoor map visualization, we may use a floor editor tool shared by a team member. This option is attractive because:
+For the actual indoor map visualization, we may use a floor editor tool shared by a team member. This option is good because:
 
 * It is simpler to implement
 
