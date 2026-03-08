@@ -30,6 +30,7 @@
   - [[External Librairies for Indoor Navigation]]
   - [[Design Patterns Update]]
   - [[Testing Plan and Report ~ 2]]
+  - [[End2End Testing]]
   - [[Usability Testing]]
   - [[Defect Tracking Report ~ 2]]
   - [[Code Review Report ~ 2]]
