@@ -6,11 +6,11 @@
 |------------------|------------------------|------------------------|------------------------|
 | US-7: Select Starting and Destination Point         | https://github.com/The-Innovators-390/TheInnovators/issues/318 |https://youtu.be/TeopAPONoEk | DONE  |
 | US-8: Selecting Current Location as Starting Point  | https://github.com/The-Innovators-390/TheInnovators/issues/319 |https://www.youtube.com/watch?v=bpqUmiUssTg | DONE  |
-| US-9: Support SGW-Loyola route                      | https://github.com/The-Innovators-390/TheInnovators/issues/314 |       |
+| US-9: Support SGW-Loyola route                      | https://github.com/The-Innovators-390/TheInnovators/issues/314 |       | Delayed
 | US-10: Display Routes                               | https://github.com/The-Innovators-390/TheInnovators/issues/315 |https://www.youtube.com/watch?v=sr1hFGwmrvw | DONE  |
-| US-11: Display Directions                           | https://github.com/The-Innovators-390/TheInnovators/issues/316 |   |
-| US-12: Integrate Shuttle Bus Schedule               | https://github.com/The-Innovators-390/TheInnovators/issues/317 |   |
-| US-13: Support Different Transportation Mode        | https://github.com/The-Innovators-390/TheInnovators/issues/254 |   |
+| US-11: Display Directions                           | https://github.com/The-Innovators-390/TheInnovators/issues/316 |   | InReview
+| US-12: Integrate Shuttle Bus Schedule               | https://github.com/The-Innovators-390/TheInnovators/issues/317 |   | Delayed
+| US-13: Support Different Transportation Mode        | https://github.com/The-Innovators-390/TheInnovators/issues/254 |   | Delayed
 
 ## Sprint 04: Maestro Testing Table
 
