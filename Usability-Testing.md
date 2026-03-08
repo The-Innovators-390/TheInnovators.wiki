@@ -18,7 +18,7 @@ The test users were approximately ten in number, with the majority being in the 
 
 # Below are the results for our usability testing using Smartlook
 
-<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/2c265811-30a0-42e4-958c-a5521871aa8d" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/2c265811-30a0-42e4-958c-a5521871aa8d" />
 
 <img width="394" height="202" alt="image" src="https://github.com/user-attachments/assets/eb550a64-4f8b-47c9-812a-d142ae410b9e" />
 
