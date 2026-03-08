@@ -11,7 +11,7 @@ ADD DESCRIPTION
 | US-10: Display Routes                               |  |https://www.youtube.com/watch?v=sr1hFGwmrvw | DONE  |
 | US-11: Display Directions                           |  |   |
 | US-12: Integrate Shuttle Bus Schedule               |  |   |
-| US-13: Support Different Transportation Mode        |  |   |
+| US-13: Support Different Transportation Mode        | https://github.com/The-Innovators-390/TheInnovators/issues/254 |   |
 
 ## Sprint 04: Maestro Testing Table
 
