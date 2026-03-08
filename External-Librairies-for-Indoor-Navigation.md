@@ -79,9 +79,9 @@ A shortest-path algorithm such as Dijkstra’s algorithm could then calculate th
 
 Technologies that could be used
 
-react-native-svg → render floor plans
+react-native-svg to render floor plans
 
-react-native-gesture-handler → zoom and pan controls
+react-native-gesture-handler for the zoom and pan controls
 
 Custom graph algorithms for pathfinding
 
