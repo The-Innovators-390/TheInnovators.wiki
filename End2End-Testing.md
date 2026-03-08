@@ -5,10 +5,10 @@ ADD DESCRIPTION
 
 | User Story| Maestro Test Link | Youtube Link | Status
 |------------------|------------------------|------------------------|------------------------|
-| US-7: Select Starting and Destination Point         | https://youtu.be/TeopAPONoEk | DONE  |
-| US-8: Selecting Current Location as Starting Point  | https://www.youtube.com/watch?v=bpqUmiUssTg | DONE  |
+| US-7: Select Starting and Destination Point         | |https://youtu.be/TeopAPONoEk | DONE  |
+| US-8: Selecting Current Location as Starting Point  | |https://www.youtube.com/watch?v=bpqUmiUssTg | DONE  |
 | US-9: Support SGW-Loyola route                      |  |       |
-| US-10: Display Routes                               | https://www.youtube.com/watch?v=sr1hFGwmrvw | DONE  |
+| US-10: Display Routes                               |  |https://www.youtube.com/watch?v=sr1hFGwmrvw | DONE  |
 | US-11: Display Directions                           |  |   |
 | US-12: Integrate Shuttle Bus Schedule               |  |   |
 | US-13: Support Different Transportation Mode        |  |   |
