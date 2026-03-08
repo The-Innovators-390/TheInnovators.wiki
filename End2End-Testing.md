@@ -5,8 +5,8 @@ ADD DESCRIPTION
 
 | User Story| Maestro Test Link | Youtube Link | Status
 |------------------|------------------------|------------------------|------------------------|
-| US-7: Select Starting and Destination Point         | |https://youtu.be/TeopAPONoEk | DONE  |
-| US-8: Selecting Current Location as Starting Point  | |https://www.youtube.com/watch?v=bpqUmiUssTg | DONE  |
+| US-7: Select Starting and Destination Point         | https://github.com/The-Innovators-390/TheInnovators/issues/318 |https://youtu.be/TeopAPONoEk | DONE  |
+| US-8: Selecting Current Location as Starting Point  | https://github.com/The-Innovators-390/TheInnovators/issues/319 |https://www.youtube.com/watch?v=bpqUmiUssTg | DONE  |
 | US-9: Support SGW-Loyola route                      | https://github.com/The-Innovators-390/TheInnovators/issues/314 |       |
 | US-10: Display Routes                               | https://github.com/The-Innovators-390/TheInnovators/issues/315 |https://www.youtube.com/watch?v=sr1hFGwmrvw | DONE  |
 | US-11: Display Directions                           | https://github.com/The-Innovators-390/TheInnovators/issues/316 |   |
