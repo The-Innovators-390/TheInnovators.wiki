@@ -1,5 +1,3 @@
-mockups done in sprint 4 in preparation for sprint 5 + po feedback
-
 The following annotated UI prototypes define how the Campus Guide App should behave for all Sprint 05 user stories. Each screen is linked to a specific user story, supported by personas, and includes design notes and accessibility considerations. These prototypes serve as the reference for implementation during Sprint 05.
 
 **Those UI mockups are in preparation of Epic 04 implementation: Indoor Directions.**
