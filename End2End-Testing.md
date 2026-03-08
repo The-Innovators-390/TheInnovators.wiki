@@ -1,4 +1,3 @@
-ADD DESCRIPTION
 
 
 ## Sprint 03: Maestro Testing Table
