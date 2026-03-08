@@ -36,7 +36,7 @@ Once the graph is built, we can use a shortest path algorithm (such as Dijkstra�
 Several external tools and approaches were evaluated to determine the best way to implement this.
 
 ***
-**Option 1 — Mapbox Indoor Mapping**
+**Option 1: Mapbox Indoor Mapping**
 **Overview**
 
 Mapbox provides a powerful mapping platform that supports custom indoor maps and multi-floor visualization. Indoor spaces can be modeled using GeoJSON data, where each room or space is represented as a polygon.
@@ -66,7 +66,7 @@ Cons
 * More complex than necessary for the scope of our project
 
 ***
-**Option 2 — Custom Indoor Navigation Using Floor Plans**
+**Option 2: Custom Indoor Navigation Using Floor Plans**
 **Overview**
 
 Since we already have access to Concordia floor plans, we can build a custom indoor navigation system using React Native libraries.
@@ -104,7 +104,7 @@ Cons
 * Potentially more development effort
 
 ***
-**Option 3 — HERE Platform**
+**Option 3: HERE Platform**
 **Overview**
 
 HERE Technologies provides a location services platform that supports mapping, routing, navigation, and indoor mapping.
