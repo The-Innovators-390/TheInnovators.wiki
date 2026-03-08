@@ -33,7 +33,34 @@ Furthermore, the team dedicated a significant portion of the sprint to refactori
 
 
 **Start Doing:**
+1) After Sprint 03 Retrospective, we established as a team that one of our challenges was to update our GitHub Project in a timely manner. This created some issues mainly miscommunication. Also, since issues were closed way after they were actually completed, it caused us to get an inaccurate burndown chart at the end of the sprint. This not only affects our the representation of our work but also does not help us better understand our team velocity. As you saw in Sprint 03 Documentation, the burndown chart shows incomplete user points which is incorrect as tasks were started and completed in a balanced manner during the two weeks that formed the Sprint.
 
+Following this, we setup an automation through GitHub Actions that will automatically move the linked Issues in a PR to the appropriate section in the Backlog. 
+
+https://github.com/The-Innovators-390/TheInnovators/pull/299 
+
+When an issue in linked to a Pull Request, it is moved to the In Review section. When the PR is closed but not merged, the issue is moved to the To Do section as it was not completed. When the PR is merged, the issue linked is moved to the Closed section. The functionality of the automation was tested and approved in a test-PR and test-Issue as shown below.
+
+https://github.com/The-Innovators-390/TheInnovators/pull/300
+
+<img width="1121" height="180" alt="image" src="https://github.com/user-attachments/assets/5c622f6b-7487-4f53-abe8-48792fae6bf3" />
+
+
+<img width="547" height="321" alt="image" src="https://github.com/user-attachments/assets/5714701b-d2f2-4dc5-9a95-b56837edd289" />
+
+However, there was another challenge that we faced in Sprint 04: if the author of the PR did not include "Closes #of the issue" in the PR description when first opening the PR, then the automation would not run as it was implemented to be triggered when the keywork "Closes" is in the description.
+
+_This design choice was made to accomodate the situations were a PR would be open without being linked to any issues. We did not want the automation to fail and create delays because of this special case scenario._
+
+Again, this challenge affected our generated burndown chart as similarly to Sprint 03, it was not accurately representing our advancements. Authors would forget to mention "Closes #" and as a result, issues were closed way after being completed.
+
+A strategy that we decided to implement to fix this problem is setting up PR description templates in GitHib. Those templates, similar to the issue templates, would be suggested to the author opening a PR as soon as they do. They contain all necessary information that must be included to improve our communication and clarity. Most importantly, all templates contain a Related Issues section where we can add the issue number. This change should support our developers in remembering to mention the issue at hand, and trigger the automation to run on the PR with the rest of our Continuous Integration. This solution should also help us generate more accurate burndown charts for following Sprints as issues will be closed gradually. To be continued!
+
+https://github.com/The-Innovators-390/TheInnovators/tree/main/.github/PULL_REQUEST_TEMPLATE.md
+
+Example: Feature Implementation Template
+
+<img width="1359" height="372" alt="image" src="https://github.com/user-attachments/assets/c68f2333-827f-444f-84cc-1a04ea35331b" />
 
 **Do More:**
 
