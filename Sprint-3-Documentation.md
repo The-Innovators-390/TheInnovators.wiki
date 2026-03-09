@@ -27,6 +27,11 @@ Over the course of two weeks, we completed a total of 187 user story points. The
 
 <img width="1279" height="683" alt="image" src="https://github.com/user-attachments/assets/9cb088cf-9ef7-49fa-bddb-d8f7dcf14958" />
 
+_Edit: Here is the burndown chart geenrated with the provided tools. As you can see, it is not representative of our efforts and workflow. This issue was addressed in the retrospective to attempt at solving it as well as during Sprint 4_
+
+<img width="732" height="582" alt="image" src="https://github.com/user-attachments/assets/58615d47-fae5-482b-8141-e40a70e076a8" />
+
+
 ## Sprint 03 Restrospective
 
 
