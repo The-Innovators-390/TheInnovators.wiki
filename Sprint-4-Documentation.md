@@ -21,8 +21,9 @@ Furthermore, the team dedicated a significant portion of the sprint to refactori
 
 ## Sprint 04 Burndown Chart
 
-<img width="947" height="734" alt="image" src="https://github.com/user-attachments/assets/66dfeee3-8f52-4725-9428-1fd3f9517d8a" />
+<img width="740" height="589" alt="image" src="https://github.com/user-attachments/assets/82869300-933e-4b5f-ad8b-cb29a270a9f4" />
 
+_Note: The burndown chart for Sprint 4 does not fully reflect the actual progress of the sprint. During development, several completed tasks were not immediately closed in GitHub, which caused the chart to display a higher number of remaining points than the work that was actually completed. This issue affected the accuracy of the burndown visualization. The situation was discussed by the team and is further explained and addressed in the Retrospective section._
 
 ## Sprint 04 Retrospective
 
@@ -32,7 +33,7 @@ Furthermore, the team dedicated a significant portion of the sprint to refactori
 
 **Stop Doing:**
 
-- 
+- Un assign yourself some tasks without informing the team as it can create conflict and misunderstandings. Always shoot the team a message if you cannot complete a task or is having difficulty with one so we can all step up and solve it together. 
 
 **Start Doing:**
 1) After Sprint 03 Retrospective, we established as a team that one of our challenges was to update our GitHub Project in a timely manner. This created some issues mainly miscommunication. Also, since issues were closed way after they were actually completed, it caused us to get an inaccurate burndown chart at the end of the sprint. This not only affects our the representation of our work but also does not help us better understand our team velocity. As you saw in Sprint 03 Documentation, the burndown chart shows incomplete user points which is incorrect as tasks were started and completed in a balanced manner during the two weeks that formed the Sprint.
