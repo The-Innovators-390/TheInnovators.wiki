@@ -20,6 +20,19 @@ While our testing coverage is objectively high (XX%), the unit testing coverage 
 
 <img width="823" height="569" alt="image" src="https://github.com/user-attachments/assets/c50e2c72-2c0f-4913-a74d-cef132cf099d" />
 
+### Test Code Coverage for Sprint 4
+
+<img width="1060" height="605" alt="image" src="https://github.com/user-attachments/assets/9229256f-99b2-40ae-aaea-c5abc343202e" />
+
+<img width="1063" height="674" alt="image" src="https://github.com/user-attachments/assets/78eea03f-be22-42c9-a011-ed1792ce2bcc" />
+
+<img width="1051" height="660" alt="image" src="https://github.com/user-attachments/assets/c648c430-2420-4c73-8df0-45f6e6212c9f" />
+
+<img width="1059" height="664" alt="image" src="https://github.com/user-attachments/assets/f3814418-bfbe-4faf-a363-54dbe691b07a" />
+
+<img width="1146" height="810" alt="image" src="https://github.com/user-attachments/assets/003a1143-14f0-4802-bb1f-e5932482e02c" />
+
+
 ## 6.3 Acceptance Testing
 ### Sprint 03 Acceptance Tests:
 
