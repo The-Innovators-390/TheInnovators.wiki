@@ -14,6 +14,12 @@ While our testing coverage is objectively high (XX%), the unit testing coverage 
 
 ## 6.2 Test code coverage
 
+### Test Code Coverage for Sprint 3
+
+<img width="668" height="829" alt="image" src="https://github.com/user-attachments/assets/1bb2022d-7d4e-45b0-844a-250f19777ca2" />
+
+<img width="823" height="569" alt="image" src="https://github.com/user-attachments/assets/c50e2c72-2c0f-4913-a74d-cef132cf099d" />
+
 ## 6.3 Acceptance Testing
 ### Sprint 03 Acceptance Tests:
 
