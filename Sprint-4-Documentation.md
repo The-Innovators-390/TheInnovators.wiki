@@ -28,9 +28,11 @@ Furthermore, the team dedicated a significant portion of the sprint to refactori
 
 **Keep Doing:**
 
+- Team Collaboration: Great Team Collaboration had a huge positive impact on our performance this sprint as we had a lot of PRs to review (from implementation, to refactoring, addressing Sonarqube issues, Maestro tests, etc.). All members had to pitch in of their energy and extra time and focus on delivering thorough reviews in a timely manner. This collective effort allowed us to have more time to do more refactoring than initially planned and fix more Sonarqube issues than planned. Currently all high severity issues on Sonarqube are resolved which was beyong our expectations.
 
 **Stop Doing:**
 
+- 
 
 **Start Doing:**
 1) After Sprint 03 Retrospective, we established as a team that one of our challenges was to update our GitHub Project in a timely manner. This created some issues mainly miscommunication. Also, since issues were closed way after they were actually completed, it caused us to get an inaccurate burndown chart at the end of the sprint. This not only affects our the representation of our work but also does not help us better understand our team velocity. As you saw in Sprint 03 Documentation, the burndown chart shows incomplete user points which is incorrect as tasks were started and completed in a balanced manner during the two weeks that formed the Sprint.
@@ -63,7 +65,9 @@ Example: Feature Implementation Template
 <img width="1359" height="372" alt="image" src="https://github.com/user-attachments/assets/c68f2333-827f-444f-84cc-1a04ea35331b" />
 
 **Do More:**
-
+- As a team, we discussed taking the initiative to solve more conflicts merge. Up until now, we have organized our tasks completion timeline in a sequential manner. One or two team members would focus on a user story and implement it, then after merge 2 other members would work on the following user story. This strategy had its advantages: we had limited people working on the code at the same time and had very little merge conflicts to solve. This saved us time and headaches.
+In the upcoming sprints, we discussed potentially changing the way we approach user stories and start implementing more than one in parallel, then invest time solving merge conflicts. This will allow us to advance earlier in user stories and possibly finish the implementation earlier. This new strategy will be revisited during the planning of Sprint 5.
 
 **Do Less:**
 
+- Postponing of smaller tasks: as the sprint progressed, we had to postpone the completion of smaller tasks such as recoridng of maestro test or acceptance test to focus on other ones, and push PRs to allow more time for reviews. However, a downside to this action is that closer to the deadline we end up with numerous small tasks (with fewer points) that still need to be completed and still require some time invested. It also tend to confuse the team as we found ourselves working on sub-tasks of user stories that were closed long ago. 
