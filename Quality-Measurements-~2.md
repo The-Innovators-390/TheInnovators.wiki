@@ -67,5 +67,5 @@
 | Security vulnerabilities | 0 | 0 |
 | Code convention violations | 15 | 62 |
 
-<img width="2426" height="1459" alt="sprint_comparison" src="https://github.com/user-attachments/assets/8e6dcc56-0aa9-4851-b357-aaa5b49374b1" />
+<img width="1000" height="1459" alt="sprint_comparison" src="https://github.com/user-attachments/assets/8e6dcc56-0aa9-4851-b357-aaa5b49374b1" />
 
