@@ -64,11 +64,11 @@ End-to-end testing uses Maestro as its main tool for automation; it simulates or
 
 We also perform unit and component tests with Jest and the React Native Testing Library while using Maestro for our E2E testing coverage. There are E2E test flows that are created in yaml format under maestro/ and executed by using the Maestro CLI (for example, maestro test maestro/.yaml) or via the project's maestro:test script. Having the E2E tests in a separate location from the codebase allows us to easily read them as well as to quickly scale the tests for any future functionality.
 
-Testing individual features by interacting with the system
+**Testing individual features by interacting with the system**
 
 E2E tests are designed to validate one feature per flow by driving the app like a real user: launch, sign-in (guest or Google when needed), navigate to the target screen, perform actions, and assert outcomes. We use stable UI identifiers (e.g. testID) so selectors stay reliable across runs. Each flow targets a single feature (e.g. campus toggle, next class from calendar, route planning) so failures are easy to trace and reports stay clear.
 
-Set of steps to test the full functionality of a feature
+**Set of steps to test the full functionality of a feature**
 For each feature we define a linear sequence of steps that covers the happy path and important variants:
 
 Launch and reach the feature - Start the app, handle welcome/sign-in if required, and navigate to the screen or mode where the feature lives (e.g. map, Next Class, route mode).
