@@ -1,1 +1,19 @@
-here
+## Sprint 05: Maestro Testing Table
+
+| User Story| Maestro Test Link | Youtube Link | Status
+|------------------|------------------------|------------------------|------------------------|
+| US-18: Loading Floor Maps | | |   |  |
+| US-19: Same Floor Navigation               | | | |  |
+| US-21: Highlight Indoor POIs | | | |  |
+| US-22: Multi-Floor Navigation | |  | |  |
+| US-22: Multi-Campus Navigation | |  | |  |
+
+
+
+## Sprint 06: Maestro Testing Table
+
+| User Story| Maestro Test Link | Youtube Link | Status
+|------------------|------------------------|------------------------|------------------------|
+| US-20: Accessibility Indoor Navigation | | |   |  |
+| US-24:               | | | |  |
+| US-25:| | | |  |
