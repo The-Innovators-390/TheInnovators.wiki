@@ -9,9 +9,9 @@
 | Consolidate Conditional Expression | https://github.com/The-Innovators-390/TheInnovators/pull/338/changes/6f103b261d5c25e0fdf990617658bbe4a703f6cc |
 | Extract variable | https://github.com/The-Innovators-390/TheInnovators/pull/338/changes/175ff8b46d0c9bf678a9e71b3409dfdc16b153b7 |
 | Extract method | https://github.com/The-Innovators-390/TheInnovators/pull/338/changes/8fe759b9d105bce3a536a82ceb89b1c478668863 |
-|  |  |
-|  |  |
-|  |  |
+| Replace Magic Literal | https://github.com/The-Innovators-390/TheInnovators/pull/340/changes/966d4ba6bbf2410af35617ae47ee472d77de0073 |
+| Extract Method | https://github.com/The-Innovators-390/TheInnovators/pull/340/changes/966d4ba6bbf2410af35617ae47ee472d77de0073 |
+| Extract Method | https://github.com/The-Innovators-390/TheInnovators/pull/340/changes/966d4ba6bbf2410af35617ae47ee472d77de0073 |
 |  |  |
 |  |  |
 |  |  |
