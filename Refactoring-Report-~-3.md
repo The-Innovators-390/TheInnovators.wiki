@@ -26,6 +26,13 @@ Extract method
 
 | Sonar Fix | Link |
 |------------------|------------------------|
+| Removing unused imports | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/d58e7e8849dba0d59472c22a5697cbb22a0ee138 |
+| Mark the props of the component as read-only (12) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/8339fbbf58cb715e1a10a479325216f021d294f7 |
+| Unexpected negated condition (2) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/737b9b543fef1f62cff21b13f536dbbd305b7fdb |
+| Prefer `String#codePointAt()` over `String#charCodeAt()` (2) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/a0e5edd47dab8edf8972123bbb5e422c9547b27f |
+|  'any' overrides all other types in this union type (2) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/7ee5471b5bbb74319026de14dcd206dfb2cfd729 |
+| Prefer `String#replaceAll()` over `String#replace()` + regex (3) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/a80e92330c34ff07035d159f24fcbd7608025f20 |
+| Remove unused import (1) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/d335e1c3d33553f22387f912ed4e6cdb57d252d9 |
 |  |  |
 |  |  |
 |  |  |
@@ -33,3 +40,5 @@ Extract method
 |  |  |
 |  |  |
 |  |  |
+|  |  |
+
