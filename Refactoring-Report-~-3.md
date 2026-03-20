@@ -5,11 +5,22 @@
 | Replace Magic Number with Symbolic Constant |  https://github.com/The-Innovators-390/TheInnovators/pull/338/changes/e4127d1f2a1c1fe0dacd603cee26d15e631a4257  |    
 | Extract method | https://github.com/The-Innovators-390/TheInnovators/pull/338/changes/7e54aff33cf8fb82e65480fb71f4d1731702c2c5 |
 | Reuse existing data type | https://github.com/The-Innovators-390/TheInnovators/pull/338/changes/c8c80b42a69755f7f4dd5cc0248ff0b9c65cc1a1 |
+| Consolidate Conditional Expression | https://github.com/The-Innovators-390/TheInnovators/pull/338/changes/09910aed47218362999caf924dadfeb971200552 |
+| Consolidate Conditional Expression | https://github.com/The-Innovators-390/TheInnovators/pull/338/changes/6f103b261d5c25e0fdf990617658bbe4a703f6cc |
+| Extract variable | https://github.com/The-Innovators-390/TheInnovators/pull/338/changes/175ff8b46d0c9bf678a9e71b3409dfdc16b153b7 |
+| Extract method | https://github.com/The-Innovators-390/TheInnovators/pull/338/changes/8fe759b9d105bce3a536a82ceb89b1c478668863 |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 |  |  |
 |  |  |
 |  |  |
 
+
+Extract method
 
 ## 9.5 SonarQube Fixes
 
