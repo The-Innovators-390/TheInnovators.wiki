@@ -19,9 +19,6 @@
 |  |  |
 |  |  |
 
-
-Extract method
-
 ## 9.5 SonarQube Fixes
 
 | Sonar Fix | Link | Level | 
