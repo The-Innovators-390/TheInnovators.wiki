@@ -6,7 +6,7 @@
 | US-19: Same Floor Navigation               | | | |  |
 | US-21: Highlight Indoor POIs | | | |  |
 | US-22: Multi-Floor Navigation | |  | |  |
-| US-22: Multi-Campus Navigation | |  | |  |
+| US-23: Multi-Campus Navigation | |  | |  |
 
 
 
