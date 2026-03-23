@@ -12,7 +12,7 @@
 | Replace Magic Literal | https://github.com/The-Innovators-390/TheInnovators/pull/340/changes/966d4ba6bbf2410af35617ae47ee472d77de0073 |
 | Extract Method | https://github.com/The-Innovators-390/TheInnovators/pull/340/changes/966d4ba6bbf2410af35617ae47ee472d77de0073 |
 | Extract Method | https://github.com/The-Innovators-390/TheInnovators/pull/340/changes/966d4ba6bbf2410af35617ae47ee472d77de0073 |
-|  |  |
+| Extract Method | https://github.com/The-Innovators-390/TheInnovators/pull/348/changes/4d4d901efc650b5d49577db1a85884552150142d |
 |  |  |
 |  |  |
 |  |  |
@@ -30,7 +30,7 @@
 |  'any' overrides all other types in this union type (2) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/7ee5471b5bbb74319026de14dcd206dfb2cfd729 | Low |
 | Prefer `String#replaceAll()` over `String#replace()` + regex (3) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/a80e92330c34ff07035d159f24fcbd7608025f20 | Low |
 | Remove unused import (1) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/d335e1c3d33553f22387f912ed4e6cdb57d252d9 | Low |
-|  |  |  |
+| Fix 3 medium SonarQube issues in BuildingPopup.tsx (Extract nested components (2) and replace array index key in BuildingPopup.tsx (1)) | https://github.com/The-Innovators-390/TheInnovators/pull/348/changes/3b3cc561261a8ae8fdbb1282ec405ec5eadd9dae | Medium |
 |  |  |  |
 |  |  |  |
 |  |  |  |
