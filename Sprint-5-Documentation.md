@@ -1,6 +1,8 @@
 ## Sprint 05 Summary
 
-This sprint was focused on the partial implementation of Epic 04: Indoor Navigation. Originally, we have planned on implementing four out of the five user stories that complete this Epic. We have also discussed resolving some bugs that were flagged by some team members to improve our user interface before conducting our usability test. However, due to some and engagements overlays with school work, midterms and snow storm, some parts had to be delayed to the following sprint.
+This sprint was focused on the partial implementation of Epic 04: Indoor Navigation. 
+
+Originally, we have planned on implementing four out of the five user stories that complete this Epic. We have also discussed resolving some bugs that were flagged by some team members to improve our user interface before conducting our usability test. However, due to some and engagements overlays with school work, midterms and snow storm, some parts had to be delayed to the following sprint.
 
 We have started Sprint 5 with a total of 110 story points, and finished the sprint with 66 story points remaining. We completed 1 user story, have 2 currently in review and 1 in progress. Therefore, technically speaking, only 1 user story was completely delayed. The other ones were either completed or worked on and soon ready to-be merged. Despite wanting to merge all of our user stories, we decided as a team to not rush and take the time to properly review every feature and continue to deliver thorough PR reviews. One of our highlighted strengths in the previous release was the PR review improvement and we did not want to go back on our progress. Delaying a user story but merging clean and refactored code was still considered a win for us.
 
@@ -31,7 +33,7 @@ This is the burndown chart of Sprint 5. We had a total of 110 sotry points and f
 
 **Keep Doing**:
 
-
+- Team Collaboration. Once again, 
 **Stop Doing**:
 
 
