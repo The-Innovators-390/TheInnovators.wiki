@@ -10,6 +10,10 @@ Furthermore, we did advance in the resolution of declared bugs. During this spri
 
 Additonally, we completed our usability test using Smartlook by recording 30 sessions with different users asking them to complete pre-defined tasks using our application. Through this data, we were able to conclude some pain points that users were facing and came with a plan to solve them and better our overall user experience. More can be viewed in the Usability Testing page.
 
+All issues related to this sprint can be found in the Sprint 5 project view through the link below.
+
+https://github.com/orgs/The-Innovators-390/projects/1/views/17
+
 ### Sprint 05 USP Table:
 
 
