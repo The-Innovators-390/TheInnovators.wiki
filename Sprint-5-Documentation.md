@@ -46,7 +46,7 @@ Fortunately, we were expecting those technical troubles and collectively worked 
 
 **Stop Doing**:
 
-- 
+- Never merge a PR without 2 approvals, even if it is a simple Sonarqube fix. Two reviews is always better than one and have a better chance of catching a potential bug that could cost us too much. This was not a major issue though, more of a gentle reminder.
 
 **Start Doing**:
 
