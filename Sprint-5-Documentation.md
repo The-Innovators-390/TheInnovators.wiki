@@ -69,4 +69,6 @@ You can view the commits in detail here: https://github.com/The-Innovators-390/T
 
 **Do Less**:
 
-- 
+- Solo "Worryiness":
+
+One challenge we had this sprint is that we had several conflicting time/schedule issues due to other exams that were unexpectedly postponed. This ended up causing some delays in the implementation of the first user stories and delays in the overall sprint. This situation encouraged us as a team to have more open and honest conversations with each other where each one of us was a bit vulnerable about their time management struggles. Fortunately, we have a great team that is supportive and caring. We re-stratergized for the rest of the sprint to change our priorities and balance each others work. As a result, instead of staying stuck and negative, we simply moved our plan around and came up with a course of action that still advanced us overall and supported everyone with their midterms. 
