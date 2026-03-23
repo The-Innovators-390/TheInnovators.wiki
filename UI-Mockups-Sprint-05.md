@@ -9,7 +9,7 @@ For direct access to our mockups and a clearer view, here is our figma project t
 https://www.figma.com/design/R8qJQJ1it8g4d3NID8vi5f/Mockups-390?node-id=0-1&t=K4FAaSMcnLVcyqjD-1
 
 ***
-### **User Story 24: Show the nearest outdoor points of interest
+### User Story 24: Show the nearest outdoor points of interest
 
 **Screen 20:** 
 
