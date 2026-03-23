@@ -1,6 +1,6 @@
 ## Sprint 05 Summary
 
-This sprint was focused on the partial implementation of Epic 04: Indoor Navigation. 
+This sprint was focused on the partial implementation of **Epic 04: Indoor Navigation**. 
 
 Originally, we have planned on implementing four out of the five user stories that complete this Epic. We have also discussed resolving some bugs that were flagged by some team members to improve our user interface before conducting our usability test. However, due to some and engagements overlays with school work, midterms and snow storm, some parts had to be delayed to the following sprint.
 
@@ -42,11 +42,11 @@ Fortunately, we were expecting those technical troubles and collectively worked 
 
 **Stop Doing**:
 
-
+- 
 
 **Start Doing**:
 
-
+- Our biggest start doing this sprint was the way we approached commits when working on a feature/general implementation. As explained below, we changed our methodology regarding commits to better reflect the changes we bring to the code (whether it is refactoring or fixing a bug or fixing a Sonarqube issue). 
 
 **Do More**:
 
@@ -65,3 +65,4 @@ You can view the commits in detail here: https://github.com/The-Innovators-390/T
 
 **Do Less**:
 
+- 
