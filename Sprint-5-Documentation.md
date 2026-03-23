@@ -33,7 +33,9 @@ This is the burndown chart of Sprint 5. We had a total of 110 sotry points and f
 
 **Keep Doing**:
 
-- Team Collaboration. Once again, 
+- Team Collaboration. Once again, one of our biggest strengths during this Sprint was the team collaboration. We faced some issues at the beginning of the sprint regarding some conflicting schedules and midterm season. We also had some challenges during the implementation of US-18 where very heavy files were integrated to the project, adding some technical challenges (crashes, emulator problems, etc). Fortunately, we were expecting those technical troubles and collectively worked together on trying different solutions to make it work. We also saw some teammates proposing to take over some tasks to help aleviate the charge on other teammates and support the process. This showed team synergy and balance, a big highlight for us
+
+
 **Stop Doing**:
 
 
