@@ -1,6 +1,12 @@
 ## Sprint 05 Summary
 
+This sprint was focused on the partial implementation of Epic 04: Indoor Navigation. Originally, we have planned on implementing four out of the five user stories that complete this Epic. We have also discussed resolving some bugs that were flagged by some team members to improve our user interface before conducting our usability test. However, due to some and engagements overlays with school work, midterms and snow storm, some parts had to be delayed to the following sprint.
 
+We have started Sprint 5 with a total of 110 story points, and finished the sprint with 66 story points remaining. We completed 1 user story, have 2 currently in review and 1 in progress. Therefore, technically speaking, only 1 user story was completely delayed. The other ones were either completed or worked on and soon ready to-be merged. Despite wanting to merge all of our user stories, we decided as a team to not rush and take the time to properly review every feature and continue to deliver thorough PR reviews. One of our highlighted strengths in the previous release was the PR review improvement and we did not want to go back on our progress. Delaying a user story but merging clean and refactored code was still considered a win for us.
+
+Furthermore, we did advance in the resolution of declared bugs. During this sprint, we resolved three UI bugs that were flagged previously. They were all addressed in the same PR, under different commits (that can be viewed in our Defect Tracking Page). We also refactored several parts of the code through this PR by providing insightful comments and guidelines through team work. 
+
+Additonally, we completed our usability test using Smartlook by recording 30 sessions with different users asking them to complete pre-defined tasks using our application. Through this data, we were able to conclude some pain points that users were facing and came with a plan to solve them and better our overall user experience. More can be viewed in the Usability Testing page.
 
 ### Sprint 05 USP Table:
 
@@ -15,6 +21,9 @@
 
 ## Sprint 05 Burndown Chart
 
+This is the burndown chart of Sprint 5. We had a total of 110 sotry points and finished the sprint with 44 of them completed.
+
+<img width="1295" height="733" alt="image" src="https://github.com/user-attachments/assets/86ca209c-60b4-45e8-a2d1-301aea30dbe6" />
 
 
 ## Sprint 05 Restrospective
