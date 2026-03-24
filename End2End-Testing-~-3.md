@@ -14,6 +14,6 @@
 
 | User Story| Maestro Test Link | Youtube Link | Status
 |------------------|------------------------|------------------------|------------------------|
-| US-20: Accessibility Indoor Navigation | | |   |  |
-| US-24:               | | | |  |
-| US-25:| | | |  |
+| US-20: Accessibility Indoor Navigation |https://github.com/The-Innovators-390/TheInnovators/issues/354 | |   |  |
+| US-24:               |https://github.com/The-Innovators-390/TheInnovators/issues/356 | | |  |
+| US-25:|https://github.com/The-Innovators-390/TheInnovators/issues/358 | | |  |
