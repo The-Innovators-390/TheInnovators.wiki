@@ -4,6 +4,7 @@
 
 ### Sprint 06 USP Table:
 
+Total 121 USP for Sprint 6
 
 | Story ID | Name | Planned USP | Status |
 |---------|------|-------------|--------|
