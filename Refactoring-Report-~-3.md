@@ -31,7 +31,7 @@
 | Prefer `String#replaceAll()` over `String#replace()` + regex (3) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/a80e92330c34ff07035d159f24fcbd7608025f20 | Low |
 | Remove unused import (1) | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/d335e1c3d33553f22387f912ed4e6cdb57d252d9 | Low |
 | Fix 3 medium SonarQube issues in BuildingPopup.tsx (Extract nested components (2) and replace array index key in BuildingPopup.tsx (1)) | https://github.com/The-Innovators-390/TheInnovators/pull/348/changes/3b3cc561261a8ae8fdbb1282ec405ec5eadd9dae | Medium |
-|  |  |  |
+| Removing unused import of 'Platform' | https://github.com/The-Innovators-390/TheInnovators/pull/348/changes/e3c6555c1d81e81f818097ec5346bc278cf232d7 | Low |
 |  |  |  |
 |  |  |  |
 |  |  |  |
