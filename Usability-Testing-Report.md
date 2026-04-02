@@ -58,7 +58,7 @@ Remark: the task itself was done successfully, but there was confusion at the st
 
 
 <br>
-## Summary of results <br>
+** Summary of results** <br>
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/384c3899-df76-45d2-bfc1-bb3baee6e01c" />
 
 <br>
