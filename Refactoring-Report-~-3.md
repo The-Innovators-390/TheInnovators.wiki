@@ -21,6 +21,23 @@
 
 ## 9.5 SonarQube Fixes
 
+Throughout the project, we used SonarQube to monitor code smells, code quality issues, and other maintainability concerns. It played an important role in helping us catch problems that could easily have gone unnoticed during development. 
+
+To resolve these issues, we took different approaches depending on the context: when an issue was introduced by newly implemented code and time allowed, it was addressed directly in the corresponding PR, as reflected in several commits in the table below. However, because of time constraints and delivery deadlines, not every issue could be fixed immediately. For that reason, we also created dedicated PRs and open issues to track and resolve the remaining SonarQube findings, some examples of which can be seen through the following links. 
+
+https://github.com/The-Innovators-390/TheInnovators/pull/378 
+
+https://github.com/The-Innovators-390/TheInnovators/pull/344
+
+https://github.com/The-Innovators-390/TheInnovators/pull/313
+
+https://github.com/The-Innovators-390/TheInnovators/pull/307
+
+https://github.com/The-Innovators-390/TheInnovators/pull/305
+
+
+In other words, it was about finding a good balance as a team. Now that we have reached the final delivery of our application, we are proud to say that there are no remaining SonarQube issues and that all flagged code smells have been addressed. 
+
 | Sonar Fix | Link | Level | 
 |------------------|------------------------|------------------------|
 | Removing unused imports | https://github.com/The-Innovators-390/TheInnovators/pull/344/changes/d58e7e8849dba0d59472c22a5697cbb22a0ee138 | Low | 
