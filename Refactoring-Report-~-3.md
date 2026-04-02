@@ -33,9 +33,10 @@
 | Fix 3 medium SonarQube issues in BuildingPopup.tsx (Extract nested components (2) and replace array index key in BuildingPopup.tsx (1)) | https://github.com/The-Innovators-390/TheInnovators/pull/348/changes/3b3cc561261a8ae8fdbb1282ec405ec5eadd9dae | Medium |
 | Removing unused import of 'Platform' | https://github.com/The-Innovators-390/TheInnovators/pull/348/changes/e3c6555c1d81e81f818097ec5346bc278cf232d7 | Low |
 | Reduce Complexity from 19 to 15 | https://github.com/The-Innovators-390/TheInnovators/pull/370/changes/d4951d64b45ddf13dc83dffa7ab85cc5a504766e | High |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Remaining Low Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/378/changes/3d41401895959753278bd76dbf4b26d39bb39231 | Low |
+| Remaining Medium Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/378/changes/77bb23796c1ef175314f59e8b5fee535463ac6c0 | Medium |
+| Remaining High Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/378/changes/3ab77ff473082c089e8fb3af57e957f554cfda17 | High |
+| Remaining Medium Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/378/changes/4df334c6c6591f5b8c23980871cb7abcdcdd8fa3 | Medium |
+| Remaining Medium Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/378/changes/fd6b79a74fbc74b057114964be1ac30bf76958f6 | Medium |
+| Remaining Medium Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/378/changes/e529203e24e8c748b1b076281e4a0e6f64dbb229 | Medium |
 
