@@ -58,6 +58,7 @@ Remark: the task itself was done successfully, but there was confusion at the st
 
 
 <br>
+## Summary of results <br>
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/384c3899-df76-45d2-bfc1-bb3baee6e01c" />
 
 <br>
@@ -68,7 +69,7 @@ other heatmaps
 
 
 ## The UI fixes made :
-Fixed the UI bug so that the "Get Directions" icon now includes an "X" button to remove it. Also updated "Get Directions" to use a button-style component to avoid confusing users.
+Fixed the UI bug so that the "Get Directions" icon now includes an "X" button to remove it. Also updated "Get Directions" to use a button-style component to avoid confusing users.<br>
 <img width="276" height="619" alt="image" src="https://github.com/user-attachments/assets/72897a22-a7a0-4af8-bf08-59aa3182df66" />
 <img width="274" height="622" alt="image" src="https://github.com/user-attachments/assets/16194def-85e6-4afd-8ba9-e04170966535" />
 
