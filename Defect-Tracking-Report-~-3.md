@@ -13,7 +13,7 @@
 | #350 | https://github.com/The-Innovators-390/TheInnovators/issues/350 | https://github.com/The-Innovators-390/TheInnovators/pull/348/changes/278249220f518efbb4da0112f05aa32abcb2b442 |
 | #351 | https://github.com/The-Innovators-390/TheInnovators/issues/351 | https://github.com/The-Innovators-390/TheInnovators/pull/348/changes/7fe4f6f290022defef0052998ebb85902a82a6a7 |
 | #352 | https://github.com/The-Innovators-390/TheInnovators/issues/352 | https://github.com/The-Innovators-390/TheInnovators/pull/348/changes/c6ae7e6878861489435bd96982631ba672d33933 |
-| # |  |  |
+| #379 | https://github.com/The-Innovators-390/TheInnovators/issues/379 | https://github.com/The-Innovators-390/TheInnovators/pull/380 |
 | # |  |  |
 | # |  |  |
 | # |  |  |
