@@ -3,7 +3,7 @@
 | User Story| Maestro Test Link | Youtube Link | Status
 |------------------|------------------------|------------------------|------------------------|
 | US-18: Loading Floor Maps |https://github.com/The-Innovators-390/TheInnovators/issues/322 |https://www.youtube.com/watch?v=tjgsP_Vo8tk |Done   |  |
-| US-19: Same Floor Navigation               |https://github.com/The-Innovators-390/TheInnovators/issues/325 |https://www.youtube.com/watch?v=lPDzyTW2RAk&t=2s |In Review |  |
+| US-19: Same Floor Navigation               |https://github.com/The-Innovators-390/TheInnovators/issues/325 |https://www.youtube.com/watch?v=lPDzyTW2RAk&t=2s |Done |  |
 | US-21: Highlight Indoor POIs |https://github.com/The-Innovators-390/TheInnovators/issues/68 | | |  |
 | US-22: Multi-Floor Navigation |https://github.com/The-Innovators-390/TheInnovators/issues/327 |  | |  |
 | US-23: Multi-Campus Navigation |https://github.com/The-Innovators-390/TheInnovators/issues/331 |  | |  |
@@ -14,6 +14,6 @@
 
 | User Story| Maestro Test Link | Youtube Link | Status
 |------------------|------------------------|------------------------|------------------------|
-| US-20: Accessibility Indoor Navigation |https://github.com/The-Innovators-390/TheInnovators/issues/354 | |   |  |
+| US-20: Accessibility Indoor Navigation |https://github.com/The-Innovators-390/TheInnovators/issues/354 | |https://www.youtube.com/shorts/iC47FU3Y-XY   |  |
 | US-24:               |https://github.com/The-Innovators-390/TheInnovators/issues/356 | | |  |
 | US-25:|https://github.com/The-Innovators-390/TheInnovators/issues/358 | | |  |
