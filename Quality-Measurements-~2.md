@@ -57,7 +57,7 @@
 
 # Sprint Quality Metrics
 
-| Metric | Sprint 3 (9 Feb – 22 Feb) | Sprint 4 (23 Feb – 8 Mar) |
+| Metric | Sprint 4 ( 9 Mar – 22 Mar) | Sprint 5 (23 Mar – 5 Aril ) |
 |--------|----------------------------|----------------------------|
 | Size (LoC) | 7184 | 11922 |
 | Duplication | 0% | 0% |
