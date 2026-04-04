@@ -16,4 +16,4 @@
 |------------------|------------------------|------------------------|------------------------|
 | US-20: Accessibility Indoor Navigation |https://github.com/The-Innovators-390/TheInnovators/issues/354 |https://www.youtube.com/shorts/iC47FU3Y-XY | Done  |  |
 | US-24:               |https://github.com/The-Innovators-390/TheInnovators/issues/356 | | |  |
-| US-25:|https://github.com/The-Innovators-390/TheInnovators/issues/358 | | |  |
+| US-25:|https://github.com/The-Innovators-390/TheInnovators/issues/358 |https://youtu.be/QZ5dJeOmYrY | |  |
