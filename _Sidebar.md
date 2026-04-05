@@ -50,6 +50,9 @@
   - [[Refactoring Report ~ 3]]
   - [[Quality Measurements ~3]]
 
+## Conclusion
+- [[Conclusion]]
+
 
 
 
