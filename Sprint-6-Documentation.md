@@ -24,8 +24,6 @@ This sprint was a great way for us to bring the project to a close. We persevere
 
 ### Sprint 06 USP Table:
 
-Total 121 USP for Sprint 6
-
 | Story ID | Name | Planned USP | Status |
 |---------|------|-------------|--------|
 | #48 | US-19: Show Shortest Path Directions | 23 | DONE |
@@ -36,6 +34,7 @@ Total 121 USP for Sprint 6
 | #112 | US-24: Show the nearest X (or based on a range) outdoor points of interest |19| DONE |
 | #113 | US-25: Show directions to a selected outdoor point of interest | 24 | DONE |
 
+**Total: 121 USP**
 
 ## Sprint 06 Burndown Chart
 
