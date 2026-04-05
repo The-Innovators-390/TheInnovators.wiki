@@ -1,4 +1,13 @@
 # Iterative Development
+
+### 
+Over the past four months, we developed a mobile application that supports both indoor and outdoor navigation on Android and iOS devices. We began by creating user personas that reflect real campus users and consistently used them to guide our design decisions, ensuring the interface meets their needs.
+
+Throughout development, our goal was to deliver a platform that is simple, intuitive, and innovative. Key achievements include a seamless integration of indoor and outdoor navigation, along with a clean and user-friendly layout. We also introduced a distinctive accessibility mode, where the navigation bar and steps turn blue to clearly differentiate it from standard navigation.
+
+To enhance engagement, we incorporated gamified icons for indoor points of interest and used distinct color palettes for each campus while staying aligned with Concordia University’s branding (burgundy and gold). Collaboration was central to our process, every UI decision was made collectively, ensuring team alignment before implementation. Most importantly, we continuously integrated PO feedback throughout each sprint, allowing us to iteratively refine the application and ensure it met expectations.
+
+
 ## Home Screen
 ### 
 We progressively improved the home screen across the 6 sprints based on PO feedback.
