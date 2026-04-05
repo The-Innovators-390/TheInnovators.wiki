@@ -2,9 +2,11 @@
 
 This was the final sprint of our project, during which we implemented all remaining features, tidied the code through refactoring, and addressed all code smells.
 
-As shown in the table below, we began the sprint by completing the delayed user stories from Sprint 5. These included US 19, US 22, US 21, and US 23. Most of them were already under review when Sprint 6 began, but they still required fixes and refactoring before they could be merged. As part of our commitment to delivering clean and structured code, we preferred taking more time on reviews rather than rushing to merge. During the first 48 hours, we thoroughly reviewed and completed two of them. We then focused on implementing US 20 and US 23 in the same PR, working collaboratively as a team. During the second week, we implemented **Epic 05: Outdoor POIs**. By April 3, 2026, all of our remaining user stories had been approved by our product owner.
+As shown in the table below, we began the sprint by completing the delayed user stories from Sprint 5. These included US 19, US 22, US 21, and US 23. Most of them were already under review when Sprint 6 began, but they still required fixes and refactoring before they could be merged. As part of our commitment to delivering clean and structured code, we preferred taking more time on reviews rather than rushing to merge. During the first 48 hours, we thoroughly reviewed and completed two of them. We then focused on implementing US 20 and US 23 in the same PR, working collaboratively as a team. During the second week, we implemented **Epic 05: Outdoor POIs**. 
+By April 3, 2026, all of our remaining user stories had been approved by our product owner.
 
 Furthermore, we took time during this sprint to prepare for our final delivery. We continued providing thorough reviews on every PR and explored additional refactoring patterns, as presented on the following website. 
+
 https://refactoring.com/catalog/
 
 We also refactored parts of the application to introduce more design patterns in order to improve maintainability, ensure loose coupling, and create a single point of interaction for certain components. We implemented the Facade design pattern for the Google Sign-In Home Page and the Calendar Authentication Page, as well as the Factory pattern and the Strategy pattern for our routing algorithm. These creational and structural design patterns were chosen for several reasons, which are discussed in detail on the following page:
