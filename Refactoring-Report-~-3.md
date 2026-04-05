@@ -13,11 +13,7 @@
 | Extract Method | https://github.com/The-Innovators-390/TheInnovators/pull/340/changes/966d4ba6bbf2410af35617ae47ee472d77de0073 |
 | Extract Method | https://github.com/The-Innovators-390/TheInnovators/pull/340/changes/966d4ba6bbf2410af35617ae47ee472d77de0073 |
 | Extract Method | https://github.com/The-Innovators-390/TheInnovators/pull/348/changes/4d4d901efc650b5d49577db1a85884552150142d |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+
 
 ## 9.5 SonarQube Fixes
 
