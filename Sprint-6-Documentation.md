@@ -70,6 +70,11 @@ For example, the Campus Map component was becoming too large and handling too ma
 
 **Do More**:
 
+We also discussed implementing more automation earlier on in future projects to better support our planning and project management. Doing so would help us reduce the time spent on repetitive administrative tasks, such as closing issues, updating the backlog, and keeping project tracking artifacts in sync, which would allow team members to invest more of their time and energy into development, testing, and code quality.
+
+This project gave us the opportunity to explore different types of automation through GitHub, and it showed us how valuable these tools can be when they are integrated properly into the workflow. For example, GitHub Actions can help automate tasks such as running tests on every pull request, enforcing quality checks before merges, updating issue statuses, or supporting CI pipelines that give the team faster feedback on the health of the codebase. These are all things that can improve consistency, reduce manual effort, and lower the risk of small tasks being forgotten during busy sprints.
+
+Moving forward into Capstone, we want to explore these automation tools more deeply and use GitHub Actions to its full potential. Our goal is not only to automate simple management tasks, but also to create a more efficient and reliable workflow overall. By setting up useful automation earlier, we believe we can improve team productivity, strengthen project organization, and leave more room for the work that requires deeper thinking and collaboration.
 
 **Do Less**:
 
