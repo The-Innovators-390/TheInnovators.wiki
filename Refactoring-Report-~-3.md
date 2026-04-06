@@ -55,3 +55,16 @@ In other words, it was about finding a good balance as a team. Now that we have 
 | Remaining High Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/370/changes/d4951d64b45ddf13dc83dffa7ab85cc5a504766e | High |
 | Remaining Medium Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/392/changes/81e5979e4e3138c02ea10882ef078886ce8770b3 | Medium |
 | Remaining Medium Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/392/changes/bb47639ef641f10d21882d5db98cee9bb4fc36bd | Medium |
+
+
+### Final SonarQube Overview
+
+<img width="1365" height="280" alt="image" src="https://github.com/user-attachments/assets/a8bd0d99-a1e4-4bfb-9ac3-9ba25acec658" />
+
+**Issue Tracker:**
+
+<img width="448" height="452" alt="image" src="https://github.com/user-attachments/assets/13e6fb22-8a8d-405e-8880-d469a131f7f6" />
+
+<img width="449" height="442" alt="image" src="https://github.com/user-attachments/assets/4f527426-ccdd-474b-b13a-cd3328a41523" />
+
+<img width="447" height="242" alt="image" src="https://github.com/user-attachments/assets/ad6bbdab-8174-4b80-838a-4cac70e639e5" />
