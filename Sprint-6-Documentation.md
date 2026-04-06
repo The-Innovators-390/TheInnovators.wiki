@@ -45,16 +45,27 @@ For this final Sprint, we had a total of 121 USP to complete in 2 weeks. This nu
 
 ## Sprint 06 Restrospective
 
+This sprint retrospective was definitely special, as it concluded the hard work we have done over the past three months. We reflected on our growth as a team and on the software practices that developed and evolved since Sprint 1. For many of us, this project was our first of this size, and it brought a lot of learning with it. We are grateful for all the lessons we learned and are excited to carry them with us into Capstone.
 
 **Keep Doing**:
 
+There are a lot of practices that we developed and that we will keep doing in Capstone and in other projects. The first one is team organization and communication. One of our strengths starting in Sprint 1 was the way our team organized its time and dedicated specific slots during the week to attend meetings and discuss our project and everything that was up to date. This allowed us to brainstorm together, help resolve blockers, realign our priorities, and build a great team connection. We continued this practice until the end of the project, as it was a strong point for us.
+
+The second point we want to keep doing is maintaining the quality of our PR reviews. Instead of focusing only on functionality, we shifted during Release 02 toward a different approach where we not only covered functionality but also included deeper analysis of the UI and potential bugs, and most importantly, a focus on code quality. This approach did require more work, but it improved the quality of our work and allowed us to dive deeper into refactoring strategies.
+
+The third point we would like to keep doing is the approach we used to develop our UI mockups. We would brainstorm as a team the main points we wanted to incorporate, then the UI team would come up with low-fidelity mockups to get feedback. The feedback was then incorporated to create high-fidelity prototypes and get another round of feedback. This allowed us to take everyone’s opinions into account and integrate everyone’s vision. It also allowed us to discuss feasibility and plan features in advance.
 
 **Stop Doing**:
 
-
+One thing we want to stop doing, and that is a lesson we learned during this project, is the late implementation of design patterns. Even though we refactored some parts of our code to implement them, the real purpose of design patterns is to structure the code early on and support maintainability. Had we implemented them earlier, we would have saved time, effort, and cost. When extending some features, we also would have been able to do it in a more scalable and smarter way, since the skeleton would already have been in place. Our goal moving forward is to think more carefully about design patterns and implement them earlier on. Well-designed code is good code.
 
 **Start Doing**:
 
+Going back to the stop-doing point, one thing we want to start doing is implementing design patterns early on. This means discussing them, designing them, and studying the code structure during the design stage, while still leaving room for flexibility, refinement, and requirement changes. That way, when someone starts coding a feature, they can follow an already established pattern and have a clearer strategy to build with.
+
+This would help us avoid long refactoring-focused code reviews where we end up suggesting an overwhelming amount of structural changes, and it would also prevent late design pattern implementation. On the other hand, it would make the code more maintainable and more ready for extension, which is something we struggled with during the later stages of the project.
+
+For example, the Campus Map component was becoming too large and handling too many responsibilities. We had to refactor several parts of it through commits across different PRs as well as dedicated PRs. If we had implemented design patterns from the beginning, we would have saved time and effort on those tasks.
 
 
 **Do More**:
