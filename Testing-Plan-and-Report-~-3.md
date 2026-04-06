@@ -27,23 +27,21 @@ While our testing coverage is objectively high (XX%), the unit testing coverage 
 
 | User Story | Link|
 |------------------|------------------------|
-| AT-07 | https://github.com/The-Innovators-390/TheInnovators/issues/235  |
-| AT-08 |https://github.com/The-Innovators-390/TheInnovators/issues/236  |
-| AT-09 | https://github.com/The-Innovators-390/TheInnovators/issues/249 |
-| AT-10 | https://github.com/The-Innovators-390/TheInnovators/issues/238 |
-| AT-11 | https://github.com/The-Innovators-390/TheInnovators/issues/244 |
-| AT-12 | https://github.com/The-Innovators-390/TheInnovators/issues/247 |
-| AT-13 | https://github.com/The-Innovators-390/TheInnovators/issues/248 |
+| AT-18 | https://github.com/The-Innovators-390/TheInnovators/issues/323  |
+| AT-19 |https://github.com/The-Innovators-390/TheInnovators/issues/326  |
 
 
-### Sprint 05 Acceptance Tests:
+
+### Sprint 06 Acceptance Tests:
 
 | User Story | Link|
 |------------------|------------------------|
-| AT-14  | https://github.com/The-Innovators-390/TheInnovators/issues/273 |
-| AT-15 | https://github.com/The-Innovators-390/TheInnovators/issues/272 |
-| AT-16 | https://github.com/The-Innovators-390/TheInnovators/issues/271 |
-| AT-17 | https://github.com/The-Innovators-390/TheInnovators/issues/269  |
+| AT-20 | https://github.com/The-Innovators-390/TheInnovators/issues/355 |
+| AT-21 | https://github.com/The-Innovators-390/TheInnovators/issues/324 |
+| AT-22 | https://github.com/The-Innovators-390/TheInnovators/issues/328 |
+| AT-23 | https://github.com/The-Innovators-390/TheInnovators/issues/332 |
+| AT-24 | https://github.com/The-Innovators-390/TheInnovators/issues/357  |
+| AT-25 | https://github.com/The-Innovators-390/TheInnovators/issues/359  |
 
 
 ## 6.4 System/End-2-End Tests
