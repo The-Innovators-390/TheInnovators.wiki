@@ -78,3 +78,7 @@ Moving forward into Capstone, we want to explore these automation tools more dee
 
 **Do Less**:
 
+As part of the retrospective, we also discussed how we sometimes tended to work alone on certain parts and did not always share when we were having issues. Overall, this ended up delaying us at several points, which is something we want to avoid in an even bigger project like Capstone.
+
+Moving forward, we want to be more intentional about communicating blockers early and asking for support sooner. In a larger project, waiting too long to raise an issue can have a bigger impact on timelines, coordination, and dependency management. By being more transparent about challenges as they come up, we can help each other faster, reduce delays, and collaborate more effectively as a team.
+
