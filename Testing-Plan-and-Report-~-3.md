@@ -14,11 +14,17 @@ While our testing coverage is objectively high (XX%), the unit testing coverage 
 
 ## 6.2 Test code coverage
 
-### Test Code Coverage for Sprint 5
+### Test Code Coverage for Release 03
+
+<img width="626" height="535" alt="image" src="https://github.com/user-attachments/assets/d6559ee9-ed8a-4045-ba67-11f8e6ccb8d2" />
 
 
+<img width="635" height="544" alt="image" src="https://github.com/user-attachments/assets/60d9e031-716f-46aa-b4c5-ddaaffbfaaac" />
 
-### Test Code Coverage for Sprint 
+<img width="575" height="538" alt="image" src="https://github.com/user-attachments/assets/d743be99-e57b-4b6a-a24a-99497f070664" />
+
+<img width="644" height="421" alt="image" src="https://github.com/user-attachments/assets/fbe8ddcb-bb0d-45ed-8784-17ab1f5ee2dd" />
+
 
 
 
