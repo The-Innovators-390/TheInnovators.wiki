@@ -53,4 +53,5 @@ In other words, it was about finding a good balance as a team. Now that we have 
 | Remaining Medium Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/378/changes/fd6b79a74fbc74b057114964be1ac30bf76958f6 | Medium |
 | Remaining Medium Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/378/changes/e529203e24e8c748b1b076281e4a0e6f64dbb229 | Medium |
 | Remaining High Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/370/changes/d4951d64b45ddf13dc83dffa7ab85cc5a504766e | High |
-
+| Remaining Medium Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/392/changes/81e5979e4e3138c02ea10882ef078886ce8770b3 | Medium |
+| Remaining Medium Code Smell | https://github.com/The-Innovators-390/TheInnovators/pull/392/changes/bb47639ef641f10d21882d5db98cee9bb4fc36bd | Medium |
