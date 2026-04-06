@@ -5,7 +5,7 @@ The team brings together a diverse set of skills across mobile development, back
 ***
 
 ### Reema Aboudraz - 40253549 Team Lead
-**Focus Areas:** Project coordination, Backlog Management, Architecture Model, DevOps & Infrastructure
+**Focus Areas:** Project coordination, Backlog Management, Architecture Model, UX & Interaction Design, DevOps & Infrastructure
 
 ### Rami Al  Najem - 40242034
 **Focus Areas:** Backlog Management, DevOps & Infrastructure
@@ -17,7 +17,7 @@ The team brings together a diverse set of skills across mobile development, back
 **Focus Areas:**   UX & Interaction Design, Architecture Models, DevOps & Infrastructure
 
 ### Rania Maoukout - 4024921
-**Focus Areas:**   UX & Interaction Design
+**Focus Areas:**   UX & Interaction Design, DevOps & Infrastructure
 
 ### Akshey Visuvalingam - 40270505
 **Focus Areas:**   UX & Interaction Design, DevOps & Infrastructure
@@ -26,13 +26,13 @@ The team brings together a diverse set of skills across mobile development, back
 **Focus Areas:**   UX & Interaction Design, DevOps & Infrastructure
 
 ### Samaya Anwar - 40248167
-**Focus Areas:**   UX & Interaction Design, DevOps & Infrastructure
+**Focus Areas:**   UX & Interaction Design, DevOps & Infrastructure, Testing
 
 ### Lyne Seddaoui - 40252125
 **Focus Areas:**   Architecture Model, DevOps & Infrastructure
 
 ### Yash Nathani - 40248536
-**Focus Areas:**  DevOps & Infrastructure 
+**Focus Areas:**  DevOps & Infrastructure, Testing
 
 ### Mohammad Alhaji - 40264810
 **Focus Areas:** UX & Interaction Design, DevOps & Infrastructure
