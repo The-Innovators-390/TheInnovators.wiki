@@ -6,7 +6,7 @@
 | US-19: Same Floor Navigation               |https://github.com/The-Innovators-390/TheInnovators/issues/325 |https://www.youtube.com/watch?v=lPDzyTW2RAk&t=2s |Done |  |
 | US-21: Highlight Indoor POIs |https://github.com/The-Innovators-390/TheInnovators/issues/68 |No need to implement UI testing |Done |  |
 | US-22: Multi-Floor Navigation |https://github.com/The-Innovators-390/TheInnovators/issues/327 | https://youtu.be/i6hjHwGrsbI |Done | |
-| US-23: Multi-Campus Navigation |https://github.com/The-Innovators-390/TheInnovators/issues/331 |  | |  |
+| US-23: Multi-Campus Navigation |https://github.com/The-Innovators-390/TheInnovators/issues/331 | https://youtube.com/shorts/XXCNvsNQrCg?feature=share | Done |  |
 
 
 
